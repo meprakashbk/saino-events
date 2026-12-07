@@ -670,6 +670,14 @@ h2+.rate{margin-top:1.6rem}
 .fab.hide{visibility:hidden;transition:opacity .3s,transform .3s,visibility 0s .3s}
 @media(max-width:700px) and (max-height:640px){.fab.athero{opacity:0;visibility:hidden;pointer-events:none}}
 @media(max-width:900px){footer li a{min-width:44px}}
+/* launch form: spam trap, send error, preview marker */
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ferr{color:#a3271a;order:8}
+.ferr a{text-decoration:underline}
+.fdone .demo{margin-top:1.4rem;color:var(--muted);font-size:var(--fs-note)}
+form.quick .fdone .fnav,.fdone .fnav{justify-content:flex-start}
+.fdone .fnav{margin-top:1.2rem}
+form{position:relative}
 </style>
 </head>
 <body>
@@ -860,7 +868,7 @@ h2+.rate{margin-top:1.6rem}
   <div class="wrap grid">
     <div class="reveal">
       <h2>Tell us the date and the venue</h2>
-      <p class="lead" style="margin-top:1rem">Send us the basics on WhatsApp, or give us a call. Add more details if you like, so our first conversation is better prepared.</p>
+      <p class="lead" style="margin-top:1rem">Send us the basics and we will be in touch. Add more details if you like, so our first conversation is better prepared.</p>
       <div class="reach"><a class="btn solid" href="tel:+447715389859"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Call us</span></a><a class="btn wa" href="https://wa.me/447715389859?text=Hi%20Saino%20Events%2C%20I%27d%20like%20to%20enquire%20about%20decorating%20my%20event." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path transform="translate(7.1 7.1) scale(.42)" stroke-width="3.6" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>WhatsApp</span></a></div>
       <ul>
         <li><b>Location</b><span>Aldershot, Hampshire</span></li>
@@ -871,7 +879,7 @@ h2+.rate{margin-top:1.6rem}
       </ul>
     </div>
     <form id="enq" class="reveal quick" novalidate aria-label="Enquiry form">
-      <div class="fq" id="fq"><h3>Get a quotation</h3><p>Fill in the basics and we turn them into a WhatsApp message for you to send.</p><p class="qpkg" id="qpkg" hidden></p></div>
+      <div class="fq" id="fq"><h3>Get a quotation</h3><p>Just the basics. You can add more details if you like.</p><p class="qpkg" id="qpkg" hidden></p></div>
       <div class="fbar" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
       <p class="fnote" id="fnote" aria-live="polite">Step 1 of 4 · About you</p>
       <fieldset data-step="1" data-title="About you"><legend>About you</legend>
@@ -897,9 +905,11 @@ h2+.rate{margin-top:1.6rem}
         <div class="row"><label>Preferred day<input name="mdate" type="date"><em class="err" data-for="mdate"></em></label><label>Best time<select name="mtime"><option value="">Select…</option><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Weekend</option></select><em class="err" data-for="mtime"></em></label></div>
         <label>How did you hear about us?<select name="heard"><option value="">Select…</option><option>Instagram</option><option>Facebook</option><option>Google</option><option>Friend or family</option><option>Saw our work at an event</option><option>Other</option></select><em class="err" data-for="heard"></em></label>
       </fieldset>
+      <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <p class="ferr" id="ferr" role="alert" hidden>Sorry, your enquiry did not send. Please try again, or call us on <a href="tel:+447715389859">07715 389 859</a>.</p>
       <div class="fconsent" id="fconsent"><label class="inl"><input type="checkbox" name="consent" required><span>I agree Saino Events can contact me about this enquiry. *</span></label><em class="err" data-for="consent"></em></div>
-      <div class="fnav"><button class="btn" type="button" id="fback" hidden>Back</button><button class="linkbtn" type="button" id="fmore">Add more details (optional)</button><button class="btn solid" type="button" id="fnext" hidden>Next</button><button class="btn solid" type="submit" id="fsend">Prepare WhatsApp message</button></div>
-      <div class="fdone" id="fdone" hidden role="status"><h3>Your message is ready, <span id="dname"></span>.</h3><p>Nothing has been sent yet. Press “Send on WhatsApp” to send it to us, or give us a call.</p><pre id="dsum" tabindex="0"></pre><div class="fnav"><a class="btn solid" id="dwa" href="https://wa.me/447715389859" target="_blank" rel="noopener">Send on WhatsApp</a><a class="btn" href="tel:+447715389859">Call us</a></div><div class="fnav"><button class="linkbtn" type="button" id="dcopy">Copy details</button><button class="linkbtn" type="button" id="dnew">Start again</button></div></div>
+      <div class="fnav"><button class="btn" type="button" id="fback" hidden>Back</button><button class="linkbtn" type="button" id="fmore">Add more details (optional)</button><button class="btn solid" type="button" id="fnext" hidden>Next</button><button class="btn solid" type="submit" id="fsend">Send enquiry</button></div>
+      <div class="fdone" id="fdone" hidden role="status"><h3>Thank you, <span id="dname"></span>.</h3><p>We have your enquiry and will be in touch to talk about your event.</p><p>Need us sooner? Call or send us a WhatsApp message.</p><div class="fnav"><a class="btn" href="tel:+447715389859">Call us</a><a class="btn" href="https://wa.me/447715389859" target="_blank" rel="noopener">WhatsApp</a></div><div class="fnav"><button class="linkbtn" type="button" id="dnew">Send another enquiry</button></div><p class="demo" id="dpreview" hidden>Preview copy: enquiries are not being received yet.</p></div>
     </form>
   </div>
 </section>
@@ -1034,32 +1044,36 @@ if('IntersectionObserver' in window){
   more.onclick=function(){show(0,true)};
   f.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.tagName==='INPUT'&&e.target.type!=='checkbox'&&e.target.type!=='radio'){e.preventDefault();if(mode==='quick'||i===3){if(f.requestSubmit)f.requestSubmit();else send.click()}else next.click()}});
   function vals(n){return [].slice.call(f.querySelectorAll('input[name="'+n+'"]:checked')).map(function(x){return x.value}).join(', ')}
-  function line(l,v){return v?l+': '+v+'\n':''}
-  function longDate(v){return v?new Date(v+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}):''}
-  f.addEventListener('submit',function(e){
-    e.preventDefault();if(sending)return;if(mode==='quick'?!validQuick():!valid(3))return;
-    /* guard against double submission (matters once the form is connected) */
-    sending=true;send.setAttribute('aria-disabled','true');
-    /* written in the customer's own voice: this is what they send on WhatsApp */
-    var v=function(n){return f[n].value.trim()};
-    var msg='Hello Saino Events, my name is '+v('name')+(v('partner')?' (with '+v('partner')+')':'')+'. I would like a quotation.\n\n'+
-      line('Event',f.type.value)+
-      line('Date',f.date.value?longDate(f.date.value)+(f.flex.checked?' (flexible)':''):'Not fixed yet')+
-      line('Venue or area',v('venue'))+line('Venue booked',vals('booked'))+line('Guests',f.guests.value)+
-      line('Package',f.pkg.value)+line('I would like help with',vals('svc'))+line('Budget',f.budget.value)+
-      line('Colours or style',v('style'))+line('Inspiration',v('inspo'))+line('Notes',v('msg'))+
-      line('I would like to meet by',vals('meet'))+line('Preferred day',longDate(f.mdate.value))+line('Best time',f.mtime.value)+line('I heard about you from',f.heard.value)+
-      '\nMy phone: '+v('phone')+'\nMy email: '+v('email')+(vals('contact')?'\nPlease reply by: '+vals('contact'):'');
+  /* ===== LAUNCH: set this to the CRM address that stores the enquiry and sends the emails. =====
+     While it is empty nothing is sent and the thank-you screen says it is a preview copy. */
+  var ENQUIRY_ENDPOINT='';
+  var ferr=document.getElementById('ferr'),sendLabel=send.textContent;
+  function payload(){
+    var d={form:mode,sentAt:new Date().toISOString(),page:location.href.split('#')[0]};
+    ['name','partner','email','phone','type','date','venue','guests','pkg','budget','style','inspo','msg','mdate','mtime','heard'].forEach(function(n){d[n]=f[n].value.trim()});
+    d.flexibleDate=f.flex.checked;d.replyBy=vals('contact');d.venueBooked=vals('booked');d.services=vals('svc');d.meeting=vals('meet');
+    d.consent=f.consent.checked;d.consentText=f.consent.parentNode.textContent.replace(/\*/g,'').trim();
+    return d;
+  }
+  function showDone(){
     document.getElementById('dname').textContent=f.name.value.trim().split(' ')[0];
-    document.getElementById('dsum').textContent=msg;
-    document.getElementById('dwa').href='https://wa.me/447715389859?text='+encodeURIComponent(msg);
+    document.getElementById('dpreview').hidden=!!ENQUIRY_ENDPOINT;
     steps.forEach(function(s){s.hidden=true});back.hidden=next.hidden=send.hidden=more.hidden=true;f.querySelector('.fnav').hidden=true;note.hidden=true;consentBox.hidden=true;fq.hidden=true;
     bars.forEach(function(b){b.classList.add('on')});done.hidden=false;done.querySelector('h3').setAttribute('tabindex','-1');done.querySelector('h3').focus();
+  }
+  function failed(){sending=false;send.removeAttribute('aria-disabled');send.textContent=sendLabel;ferr.hidden=false}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();if(sending)return;if(mode==='quick'?!validQuick():!valid(3))return;
+    sending=true;send.setAttribute('aria-disabled','true');ferr.hidden=true;
+    if(!ENQUIRY_ENDPOINT||f.website.value){showDone();return}
+    send.textContent='Sending…';
+    /* sent as text so a simple script endpoint accepts it without a pre-flight request */
+    var stop=window.AbortController?new AbortController():null,timer=setTimeout(function(){if(stop)stop.abort()},20000);
+    fetch(ENQUIRY_ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload()),signal:stop?stop.signal:undefined})
+      .then(function(r){clearTimeout(timer);if(!r.ok)throw new Error(r.status);send.textContent=sendLabel;showDone()})
+      .catch(function(){clearTimeout(timer);failed()});
   });
-  document.getElementById('dcopy').onclick=function(){var b=this,t=document.getElementById('dsum').textContent;
-    function ok(){b.textContent='Copied'}function fb(){var r=document.createRange();r.selectNodeContents(document.getElementById('dsum'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected: press Ctrl+C'}
-    try{navigator.clipboard.writeText(t).then(ok,fb)}catch(x){fb()}};
-  document.getElementById('dnew').onclick=function(){f.reset();sending=false;send.removeAttribute('aria-disabled');done.hidden=true;note.hidden=false;f.querySelector('.fnav').hidden=false;[].slice.call(f.querySelectorAll('.err')).forEach(function(e){e.classList.remove('on');e.textContent=''});[].slice.call(f.querySelectorAll('[aria-invalid]')).forEach(function(x){x.removeAttribute('aria-invalid');if(x.classList)x.classList.remove('bad')});var q=document.getElementById('qpkg');if(q)q.hidden=true;quickView(true)};
+  document.getElementById('dnew').onclick=function(){f.reset();ferr.hidden=true;sending=false;send.removeAttribute('aria-disabled');done.hidden=true;note.hidden=false;f.querySelector('.fnav').hidden=false;[].slice.call(f.querySelectorAll('.err')).forEach(function(e){e.classList.remove('on');e.textContent=''});[].slice.call(f.querySelectorAll('[aria-invalid]')).forEach(function(x){x.removeAttribute('aria-invalid');if(x.classList)x.classList.remove('bad')});var q=document.getElementById('qpkg');if(q)q.hidden=true;quickView(true)};
   quickView(false);
 })();
 /* phones show three reviews first; the button reveals the rest */
