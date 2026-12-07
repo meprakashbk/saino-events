@@ -230,8 +230,6 @@ html.js .reveal.in{opacity:1;transform:none}
 @keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
 .btn{position:relative;overflow:hidden}
 /* animated heading rules (transform only) */
-html.js h2.reveal::after{content:"";display:block;width:80px;height:2px;background:var(--gold);margin:1.1rem auto 0;transform:scaleX(0);transition:transform 1.1s cubic-bezier(.2,.7,.2,1) .5s}
-html.js h2.reveal.in::after{transform:scaleX(1)}
 .step{position:relative}
 .step::before{content:"";position:absolute;top:-1px;left:0;height:2px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 1.4s cubic-bezier(.2,.7,.2,1) .3s}
 html.js .step.in::before{transform:scaleX(1)}
@@ -240,7 +238,7 @@ html.js .step.in::before{transform:scaleX(1)}
 .btn.solid:hover{background-position:-50% 0}
 @media(prefers-reduced-motion:reduce){
   html.js .card .ph,html.js .gal .ph{opacity:1;transition:none}
-  html.js h2.reveal::after,html.js .step::before{transform:none;transition:none}
+  html.js .step::before{transform:none;transition:none}
 }
 @media(prefers-reduced-motion:reduce){
   html.js .reveal{opacity:1;transform:none;transition:none}
@@ -340,7 +338,6 @@ footer .soc a:hover{background:var(--gold);color:var(--green);border-color:var(-
 .pk .price b{display:block;font-family:var(--serif);font-weight:500;font-size:2.8rem;line-height:1.1}
 .pk ul{list-style:none;display:grid;gap:.55rem;margin-bottom:1.8rem}
 .pk li{padding-left:1.3rem;position:relative}
-.pk li::before{content:"\2726";position:absolute;left:0;top:.1em;color:var(--gold);font-size:.7rem}
 .pk .btn{margin-top:auto;text-align:center}
 .pk-note{margin-top:2rem;color:var(--muted);font-size:var(--fs-note);font-style:italic}
 .pk-add{margin-top:1.4rem}
@@ -630,6 +627,48 @@ form.quick .fnav{justify-content:space-between}
 .card .from,.pk .guests,.pk .price small,.card a.more,.extra a.more,.hero .txtlink,.soc a,nav a{font-weight:500}
 .rev .nm,summary,.reel figcaption,.follow p{font-size:1.35rem}
 .filters button,.pk-note{font-size:var(--fs-note)}
+/* ===== varied layouts (no section built the same way twice) ===== */
+.eyebrow + h2,.filters{margin-top:2rem}
+h2+.rate{margin-top:1.6rem}
+/* gallery: one large photo, one wide, the rest small */
+.gal{grid-auto-flow:dense}
+.gal .ph:nth-child(3){grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.gal .ph:nth-child(7){grid-column:span 2;aspect-ratio:auto}
+.gal[data-look] .ph{grid-column:auto;grid-row:auto;aspect-ratio:4/5}
+@media(max-width:800px){
+  .gal .ph:nth-child(3){grid-row:auto;aspect-ratio:4/5}
+  .gal .ph:nth-child(7){grid-column:auto;aspect-ratio:4/5}
+  .gal .ph:nth-child(8){grid-column:span 2;aspect-ratio:8/5}
+  .gal[data-look] .ph{grid-column:auto;aspect-ratio:4/5}
+}
+/* left-aligned openings */
+#services h2,#services .lead,#process h2{text-align:left;margin-inline:0}
+#services h2{max-width:22ch}
+/* services: weddings large, the other two side by side with their text */
+@media(min-width:901px){
+  #services .cards{grid-template-columns:1.15fr 1fr;column-gap:3rem;row-gap:1.8rem;text-align:left}
+  #services .card:first-child{grid-row:span 2}
+  #services .card:first-child .ph{flex:1;aspect-ratio:auto;min-height:22rem}
+  #services .card:first-child .body{flex:none}
+  #services .card:first-child a.more{margin-top:.4rem}
+  #services .card .body{text-align:left;align-items:flex-start;padding-inline:0}
+  #services .card a.more{align-self:flex-start}
+  #services .card:not(:first-child){flex-direction:row;gap:1.6rem}
+  #services .card:not(:first-child) .ph{flex:0 0 44%;aspect-ratio:4/5}
+  #services .card:not(:first-child) .body{padding-top:0;justify-content:center}
+}
+/* steps: plain numbers */
+.step .n{font-size:1.35rem;font-style:normal}
+/* packages: ruled list instead of sparkle bullets */
+.pk ul{gap:0}
+.pk li{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.pk li:last-child{border-bottom:0}
+/* FAQ: heading beside the questions on wide screens */
+@media(min-width:901px){
+  #faq .wrap{display:grid;grid-template-columns:1fr 1.7fr;gap:4rem;align-items:start;text-align:left}
+  #faq h2{text-align:left}
+  #faq .faq{margin:0;max-width:none}
+}
 </style>
 </head>
 <body>
@@ -675,17 +714,16 @@ form.quick .fnav{justify-content:space-between}
 <!-- GALLERY -->
 <section class="gallery" id="gallery">
   <div class="wrap center">
-    <p class="eyebrow reveal">Our work</p>
-    <h2 class="reveal">Moments we've helped create</h2>
+    <h2 class="reveal">Stages, arches and entrances we've styled</h2>
     <div class="filters" role="group" aria-label="Show photos by style"><button type="button" aria-pressed="true" data-look="">All</button><button type="button" aria-pressed="false" data-look="blush">Blush romance</button><button type="button" aria-pressed="false" data-look="gold">Gold and ivory</button><button type="button" aria-pressed="false" data-look="pastel">Pastel celebration</button></div>
     <div class="gal">
       <div class="ph t" data-looks="blush"><img src="assets/img/g1.webp" srcset="assets/img/g1-480.webp 480w, assets/img/g1.webp 750w" sizes="(max-width:800px) 46vw, 270px" alt="Floral pillar and white drapes with fairy lights" width="750" height="1000" loading="lazy" decoding="async"></div>
       <div class="ph" data-looks="blush"><img src="assets/img/g2.webp" srcset="assets/img/g2-480.webp 480w, assets/img/g2.webp 750w" sizes="(max-width:800px) 46vw, 270px" alt="Rose arch framing a neon sign on a white backdrop" width="750" height="1000" loading="lazy" decoding="async"></div>
-      <div class="ph w" data-looks="gold"><img src="assets/img/g3.webp" srcset="assets/img/g3-900.webp 900w, assets/img/g3.webp 1400w" sizes="(max-width:800px) 46vw, 270px" alt="Floral ring arch with a gold chesterfield sofa and stone urns" width="1400" height="1050" loading="lazy" decoding="async"></div>
+      <div class="ph w" data-looks="gold"><img src="assets/img/g3.webp" srcset="assets/img/g3-900.webp 900w, assets/img/g3.webp 1400w" sizes="(max-width:800px) 100vw, 950px" alt="Floral ring arch with a gold chesterfield sofa and stone urns" width="1400" height="1050" loading="lazy" decoding="async"></div>
       <div class="ph" data-looks="pastel"><img src="assets/img/g4.webp" srcset="assets/img/g4-480.webp 480w, assets/img/g4.webp 750w" sizes="(max-width:800px) 46vw, 270px" alt="Blue and white balloon arch with a birthday welcome sign" width="750" height="1000" loading="lazy" decoding="async"></div>
       <div class="ph w" data-looks="blush"><img src="assets/img/celebrations.webp" alt="Pink flower wall with a gold ring and a Happy Birthday neon sign" width="825" height="1100" loading="lazy" decoding="async"></div>
       <div class="ph t" data-looks="pastel"><img src="assets/img/g6.webp" srcset="assets/img/g6-480.webp 480w, assets/img/g6.webp 750w" sizes="(max-width:800px) 46vw, 270px" alt="Pastel flower wall draped in lilac fabric" width="750" height="1000" loading="lazy" decoding="async"></div>
-      <div class="ph" data-looks="blush gold"><img src="assets/img/g7.webp" srcset="assets/img/g7-480.webp 480w, assets/img/g7.webp 750w" sizes="(max-width:800px) 46vw, 270px" alt="Garden floral arch on a sunny lawn" width="750" height="1000" loading="lazy" decoding="async"></div>
+      <div class="ph" data-looks="blush gold"><img src="assets/img/g7.webp" srcset="assets/img/g7-480.webp 480w, assets/img/g7.webp 750w" sizes="(max-width:800px) 46vw, 760px" alt="Garden floral arch on a sunny lawn" width="750" height="1000" loading="lazy" decoding="async"></div>
       <div class="ph" data-looks="pastel"><img src="assets/img/g8.webp" srcset="assets/img/g8-480.webp 480w, assets/img/g8.webp 750w" sizes="(max-width:800px) 46vw, 270px" alt="Pastel balloon arch with soft pink and blue lighting" width="750" height="1000" loading="lazy" decoding="async"></div>
     </div>
     <p class="revmore"><a class="btn outline" href="https://www.instagram.com/sainoevents/" target="_blank" rel="noopener">View on Instagram</a></p>
@@ -695,8 +733,7 @@ form.quick .fnav{justify-content:space-between}
 <!-- MOMENTS (video) -->
 <section id="moments" class="moments">
   <div class="wrap center">
-    <p class="eyebrow reveal">Behind the scenes</p>
-    <h2 class="reveal">See it come to life</h2>
+    <h2 class="reveal">Our set-ups, on video</h2>
     <p class="lead reveal" style="margin-top:1rem">A few short moments from set-ups we've styled.</p>
     <div class="reels">
       <figure class="reel reveal"><video muted loop playsinline preload="none" data-poster="assets/video/reel1.webp" width="540" height="960" aria-label="Grand white aisle runner leading through a styled venue"><source src="assets/video/reel1.mp4" type="video/mp4"></video><figcaption>The grand aisle</figcaption></figure>
@@ -710,9 +747,8 @@ form.quick .fnav{justify-content:space-between}
 <!-- SERVICES -->
 <section id="services">
   <div class="wrap center">
-    <p class="eyebrow reveal">What we plan</p>
-    <h2 class="reveal">Celebrations for every chapter</h2>
-    <p class="lead reveal" style="margin-top:1rem">From elegant floral arrangements and stunning table setups to dazzling lighting and drapery, we style every event around your vision.</p>
+    <h2 class="reveal">Weddings, weaning ceremonies, birthdays and company events</h2>
+    <p class="lead reveal" style="margin-top:1rem">Flowers, stages, tables, lighting and drapery. We are based in Aldershot and work in Hampshire and across the UK.</p>
     <div class="cards">
       <article class="card reveal">
         <div class="ph"><img src="assets/img/weddings.webp" alt="Barn wedding aisle lined with white chairs and gold floral stands" width="825" height="1100" loading="lazy" decoding="async"></div>
@@ -746,8 +782,7 @@ form.quick .fnav{justify-content:space-between}
 <!-- REVIEWS (sample) -->
 <section id="reviews">
   <div class="wrap center">
-    <p class="eyebrow reveal">Happy clients</p>
-    <h2 class="reveal">What our clients say</h2>
+    <h2 class="reveal">What couples and families wrote on Google</h2>
     <div class="rate reveal"><span aria-hidden="true">★★★★★</span><small>5.0 from 15 reviews on Google</small></div>
     <div class="reviews" id="reviewlist" style="text-align:left">
       <div class="rev reveal"><div class="who"><span class="av" aria-hidden="true">R</span><span class="nm">Raphaella Joi Hernando</span></div><div class="stars" aria-hidden="true">★★★★★</div><p>“Sainoevents made our wedding planning completely stress-free and enjoyable. They didn’t fail to keep in touch with us during all the planning. Our reception was incredibly fun, and many of our guests complimented the overall venue setup. Deepen and Pawan truly listened to our vision and executed our dream wedding perfectly. The LED screen was definitely a highlight and a must-have! Everything felt so magical because of their hard work and attention to detail.”</p><span class="chip">Wedding reception</span></div>
@@ -765,9 +800,8 @@ form.quick .fnav{justify-content:space-between}
 
 <section id="packages">
   <div class="wrap center">
-    <p class="eyebrow reveal">Birthday &amp; weaning packages</p>
-    <h2 class="reveal">Clear, honest pricing</h2>
-    <p class="lead reveal" style="margin-top:1rem">Your event should be unforgettable, and the planning stress-free. Because no two events are the same, we will mix, match and customise décor, lighting and production to suit your style and budget.</p>
+    <h2 class="reveal">Birthday and weaning packages, from &pound;900</h2>
+    <p class="lead reveal" style="margin-top:1rem">Starting prices for birthdays and weaning ceremonies. Tell us your venue and guest numbers and we will quote for your day.</p>
     <div class="pk-strip reveal">
       <div class="arch"><img src="assets/img/pkg1.webp" srcset="assets/img/pkg1-480.webp 480w, assets/img/pkg1.webp 538w" sizes="(max-width:900px) 30vw, 240px" alt="First birthday setup with blue and gold balloons, arches and gift boxes" width="538" height="720" loading="lazy" decoding="async"></div>
       <div class="arch"><img src="assets/img/pkg2.webp" srcset="assets/img/pkg2-480.webp 480w, assets/img/pkg2.webp 538w" sizes="(max-width:900px) 30vw, 240px" alt="Weaning ceremony stage with a cream chaise and floral stands" width="538" height="720" loading="lazy" decoding="async"></div>
@@ -801,13 +835,12 @@ form.quick .fnav{justify-content:space-between}
 <!-- PROCESS -->
 <section id="process">
   <div class="wrap center">
-    <p class="eyebrow reveal">How it works</p>
-    <h2 class="reveal">Four simple steps</h2>
+    <h2 class="reveal">From first message to the day itself</h2>
     <div class="steps" style="text-align:left">
-      <div class="step reveal"><div class="n">01</div><h3>Get a quotation</h3><p>Tell us your date, ideas and budget using the form below.</p></div>
-      <div class="step reveal"><div class="n">02</div><h3>Plan together</h3><p>We shape the style and layout around your venue and your story.</p></div>
-      <div class="step reveal"><div class="n">03</div><h3>We build it</h3><p>Our team sources, styles and sets up the details.</p></div>
-      <div class="step reveal"><div class="n">04</div><h3>Enjoy the day</h3><p>You arrive to a styled venue and enjoy your celebration.</p></div>
+      <div class="step reveal"><div class="n">1.</div><h3>Get a quotation</h3><p>Tell us your date, ideas and budget using the form below.</p></div>
+      <div class="step reveal"><div class="n">2.</div><h3>Plan together</h3><p>We shape the style and layout around your venue and your story.</p></div>
+      <div class="step reveal"><div class="n">3.</div><h3>We build it</h3><p>Our team sources, styles and sets up the details.</p></div>
+      <div class="step reveal"><div class="n">4.</div><h3>Enjoy the day</h3><p>You arrive to a styled venue and enjoy your celebration.</p></div>
     </div>
   </div>
 </section>
@@ -815,8 +848,7 @@ form.quick .fnav{justify-content:space-between}
 <!-- FAQ -->
 <section id="faq">
   <div class="wrap center">
-    <p class="eyebrow reveal">Good to know</p>
-    <h2 class="reveal">Frequently asked questions</h2>
+    <h2 class="reveal">Questions people ask us</h2>
     <div class="faq" style="text-align:left">
       <details><summary>Where do you work?</summary><p>We are based in Aldershot, Hampshire, and serve clients across the UK.</p></details>
       <details><summary>What kinds of events do you decorate?</summary><p>Weddings, including Nepali weddings, festivals, birthdays, anniversaries, baby showers, Christmas parties, corporate events and themed events.</p></details>
@@ -831,8 +863,7 @@ form.quick .fnav{justify-content:space-between}
 <section class="contact" id="contact">
   <div class="wrap grid">
     <div class="reveal">
-      <p class="eyebrow">Ready when you are</p>
-      <h2>Let's talk about your day</h2>
+      <h2>Tell us the date and the venue</h2>
       <p class="lead" style="margin-top:1rem">Send us the basics and we will be in touch. You can add more details if you like, and our first conversation will be more prepared and personal.</p>
       <div class="reach"><a class="btn solid" href="tel:+447715389859"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Call us</span></a><a class="btn wa" href="https://wa.me/447715389859?text=Hi%20Saino%20Events%2C%20I%27d%20like%20to%20enquire%20about%20decorating%20my%20event." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path transform="translate(7.1 7.1) scale(.42)" stroke-width="3.6" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>WhatsApp</span></a></div>
       <ul>
