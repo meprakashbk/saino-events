@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wedding &amp; Event Decoration in Aldershot, Hampshire | Saino Events</title>
 <script>document.documentElement.classList.add('js')</script>
-<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}#enq fieldset,#enq .fpick,#enq .fconsent,#enq .fnav,#enq .fbar,#enq .fnote{display:none!important}</style></noscript>
 <link rel="preload" as="image" href="assets/video/hero-portrait.webp" media="(max-width:700px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/video/hero.webp" media="(min-width:701px)" fetchpriority="high">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -18,10 +18,12 @@
 <meta property="og:title" content="Saino Events | Wedding &amp; Event Planner">
 <meta property="og:description" content="Bespoke wedding and event decoration and planning in Aldershot, Hampshire, serving clients across the UK.">
 <meta property="og:url" content="https://sainoevents.co.uk/">
-<!-- Add og:image with a real photo (absolute URL, 1200x630) once final images exist -->
+<meta property="og:image" content="https://sainoevents.co.uk/assets/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Saino Events", "alternateName": "SAINO Wedding & Event Planner", "description": "Bespoke wedding and event decoration and planning business in Aldershot, Hampshire, serving clients across the UK.", "url": "https://sainoevents.co.uk/", "telephone": "+447715389859", "email": "sainoevents@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Aldershot", "addressRegion": "Hampshire", "addressCountry": "GB"}, "areaServed": "United Kingdom", "sameAs": ["https://www.facebook.com/profile.php?id=100089305625331", "https://www.instagram.com/sainoevents/", "https://www.tiktok.com/@sainoevents"]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where do you work?", "acceptedAnswer": {"@type": "Answer", "text": "We are based in Aldershot, Hampshire, and serve clients across the UK."}}, {"@type": "Question", "name": "What kinds of events do you decorate?", "acceptedAnswer": {"@type": "Answer", "text": "Weddings, including Nepali weddings, festivals, birthdays, anniversaries, baby showers, Christmas parties, corporate events and themed events."}}, {"@type": "Question", "name": "What does your décor service include?", "acceptedAnswer": {"@type": "Answer", "text": "Full-service decoration, including floral arrangements, table setups, chair covers, lighting, drapery, props and custom backdrops. Catering, LED screens, sound and fireworks are also available."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Birthday and weaning packages start from £900 (Silver, up to 100 guests), £1,200 (Gold, up to 200) and £1,800 (Platinum, up to 300). Every event is different, so your final quotation depends on your venue, date and choices. Weddings and other events are quoted individually, so please get in touch."}}, {"@type": "Question", "name": "How do I get in touch?", "acceptedAnswer": {"@type": "Answer", "text": "Call 07715 389 859 or email sainoevents@gmail.com. Our working hours are 8.00am to 5.00pm."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where do you work?", "acceptedAnswer": {"@type": "Answer", "text": "We are based in Aldershot, Hampshire, and serve clients across the UK."}}, {"@type": "Question", "name": "What kinds of events do you decorate?", "acceptedAnswer": {"@type": "Answer", "text": "Weddings, including Nepali weddings, festivals, birthdays, anniversaries, baby showers, Christmas parties, corporate events and themed events."}}, {"@type": "Question", "name": "What does your décor service include?", "acceptedAnswer": {"@type": "Answer", "text": "Full-service decoration, including floral arrangements, table setups, chair covers, lighting, drapery, props and custom backdrops. Catering, LED screens, sound and fireworks are also available."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "We have three levels of décor, from a stage and backdrop to the whole venue, with starting prices in the Packages section, and bespoke quotations if you want something different. Your quotation depends on your venue, date, number of tables and the details you choose."}}, {"@type": "Question", "name": "How do I get in touch?", "acceptedAnswer": {"@type": "Answer", "text": "Call 07715 389 859 or email sainoevents@gmail.com. Our working hours are 8.00am to 5.00pm."}}]}</script>
 <meta name="description" content="Saino Events is a bespoke wedding and event decoration and planning business in Aldershot, Hampshire, serving clients across the UK. Get a quotation.">
 <!-- Fonts are self-hosted (no request to Google, Latin subset, only the styles used). Both are SIL Open Font Licence. -->
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/jost-latin.woff2" crossorigin>
@@ -115,16 +117,9 @@ nav a:hover::after{width:100%}
 }
 /* feature band */
 /* steps */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:3.5rem}
-.step{border-top:1px solid var(--gold);padding-top:1.4rem}
-.step .n{font-family:var(--serif);font-size:2.8rem;color:var(--gold-text);line-height:1;font-style:italic}
-.step h3{font-size:1.7rem;margin:.6rem 0 .4rem}
-.step p{color:var(--muted)}
 @media(max-width:900px){
-  .steps{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:520px){
-  .steps{grid-template-columns:1fr}
 }
 /* gallery */
 .gal{display:grid;margin-top:3rem}
@@ -230,15 +225,10 @@ html.js .reveal.in{opacity:1;transform:none}
 @keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
 .btn{position:relative;overflow:hidden}
 /* animated heading rules (transform only) */
-.step{position:relative}
-.step::before{content:"";position:absolute;top:-1px;left:0;height:2px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform 1.4s cubic-bezier(.2,.7,.2,1) .3s}
-html.js .step.in::before{transform:scaleX(1)}
-.step{border-top-color:transparent!important;box-shadow:inset 0 1px 0 var(--line)}
 .btn.solid{background-image:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);background-size:250% 100%;background-repeat:no-repeat;background-position:150% 0;transition:background-position .9s,background-color .3s,color .3s,border-color .3s}
 .btn.solid:hover{background-position:-50% 0}
 @media(prefers-reduced-motion:reduce){
   html.js .card .ph,html.js .gal .ph{opacity:1;transition:none}
-  html.js .step::before{transform:none;transition:none}
 }
 @media(prefers-reduced-motion:reduce){
   html.js .reveal{opacity:1;transform:none;transition:none}
@@ -328,14 +318,6 @@ footer .soc a:hover{background:var(--gold);color:var(--green);border-color:var(-
 /* packages */
 .pk-grid{display:grid;grid-template-columns:repeat(3,1fr);margin-top:3rem;align-items:stretch;text-align:left}
 .pk{padding:2.2rem 1.8rem 2rem;display:flex;flex-direction:column;position:relative}
-.pk h3{font-size:1.7rem;text-align:center}
-.pk .guests{text-align:center;text-transform:uppercase;margin-top:.5rem}
-.pk .price{text-align:center;margin:1.4rem 0 1.2rem;border-top:1px solid rgba(197,160,89,.4);border-bottom:1px solid rgba(197,160,89,.4);padding:1rem 0}
-.pk .price small{display:block;text-transform:uppercase}
-.pk .price b{display:block;font-family:var(--serif);font-weight:500;font-size:2.8rem;line-height:1.1}
-.pk ul{list-style:none;display:grid;gap:.55rem;margin-bottom:1.8rem}
-.pk li{padding-left:1.3rem;position:relative}
-.pk .btn{margin-top:auto;text-align:center}
 .pk-note{margin-top:2rem;color:var(--muted);font-size:var(--fs-note);font-style:italic}
 .pk-add{margin-top:1.4rem}
 @media(max-width:900px){
@@ -387,13 +369,6 @@ body{background:#fff}
 .reel figcaption{color:#fff}
 /* packages: white cards, gold hairline */
 .pk{background:#fff;color:var(--ink);border:1px solid var(--gold);box-shadow:0 10px 30px rgba(4,57,39,.06)}
-.pk h3{color:var(--green)}
-.pk .guests{color:var(--muted)}
-.pk .price{border-color:var(--line)}
-.pk .price small{color:var(--gold-text)}
-.pk .price b{color:var(--green)}
-.pk .btn{background:var(--green);border-color:var(--green);color:#fff}
-.pk .btn:hover{background:var(--gold);border-color:var(--gold);color:var(--green)}
 /* one main button per section: secondary actions become quiet text links */
 .revmore .btn.outline{border:0;background:none;padding:0 0 .3rem;color:var(--green);border-bottom:1px solid var(--gold);border-radius:0}
 .revmore .btn.outline:hover{background:none;color:var(--gold-text)}
@@ -429,7 +404,6 @@ section h2{font-weight:400;letter-spacing:.005em;font-size:clamp(2.1rem,4vw,3.3r
 /* calmer cards and tiers */
 .pk{border-radius:12px}
 .pk-grid{gap:1.8rem}
-.step .n{font-weight:400}
 .rev{border-radius:6px;box-shadow:none}
 form{border-radius:6px;box-shadow:0 20px 50px -30px rgba(4,57,39,.3)}
 .faq details,#faq details{border-color:var(--line)}
@@ -513,8 +487,6 @@ form label,.gl{font-size:.875rem;letter-spacing:0;text-transform:none;font-weigh
   .hero h1{font-size:clamp(2.2rem,10.4vw,2.75rem)}
   section h2{font-size:clamp(1.85rem,8vw,2.2rem)}
   
-  .pk .price b{font-size:clamp(2rem,9vw,2.4rem)}
-  .step .n{font-size:2.4rem}
 }
 /* ===== finishing details ===== */
 /* headings balance their lines; paragraphs avoid one-word last lines */
@@ -532,7 +504,33 @@ input,select,textarea{caret-color:var(--green)}
 /* quick enquiry form: one step, two columns on wide screens */
 .fq h3{font-size:1.7rem;margin-bottom:.3rem}
 .fq p{color:var(--muted)}
-.fq .qpkg{margin-top:.6rem;font-weight:500;color:var(--green)}
+.qpkg{font-weight:500;color:var(--green)}
+.fpick{display:grid;gap:1.1rem;padding-block:1.1rem;border-block:1px solid var(--line)}
+.fpick[hidden],.pinfo[hidden]{display:none}
+.pinfo{margin-top:-.4rem;font-size:var(--fs-note);color:var(--muted)}
+.pinfo ul{list-style:none;padding:0;margin-top:.5rem;display:grid;grid-template-columns:1fr 1fr;gap:.35rem 1.1rem;color:var(--ink)}
+#enq .pinfo li{display:block;position:relative;margin:0;padding:0 0 0 1.4rem;border:0;line-height:1.5}
+#enq .pinfo li::before{content:"";position:absolute;left:.25rem;top:.3em;width:.35rem;height:.65rem;border:solid var(--gold-text);border-width:0 2px 2px 0;transform:rotate(45deg)}
+#process .lead{margin-top:1rem}
+.story{display:grid;grid-template-columns:5fr 6fr;gap:clamp(2rem,6vw,5rem);align-items:center;margin-top:3rem}
+.story figure img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:8px 8px 4px 4px}
+.story ol{list-style:none;padding:0}
+.story li{position:relative;padding:0 0 2.2rem 3.6rem}
+.story li:last-child{padding-bottom:0}
+.story li:not(:last-child)::after{content:"";position:absolute;left:1.1rem;top:2.6rem;bottom:.35rem;width:1px;background:var(--gold)}
+.story .n{position:absolute;left:0;top:0;display:grid;place-items:center;width:2.25rem;height:2.25rem;border:1px solid var(--gold);font-family:var(--serif);font-size:1.35rem;line-height:1;color:var(--gold-text);font-variant-numeric:lining-nums}
+.story h3{font-size:1.7rem;line-height:1.2;color:var(--green)}
+.story li p{margin-top:.4rem;max-width:46ch;color:var(--muted)}
+.story-end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.4rem;margin-top:3rem;padding-top:1.8rem;border-top:1px solid var(--line)}
+@media(max-width:900px){
+  .story{grid-template-columns:1fr;gap:2.2rem;max-width:540px;margin-top:2.2rem}
+  .story figure img{aspect-ratio:1/1}
+  .story-end{flex-direction:column;align-items:stretch;text-align:center}
+}
+.fconsent a{text-decoration:underline;text-underline-offset:.2em}
+details p a{color:var(--green);text-decoration:underline;text-underline-offset:.2em;white-space:nowrap}
+footer a.legal{display:inline-block;margin-left:.8rem;padding-block:.6rem;text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:600px){.pinfo ul{grid-template-columns:1fr}}
 form.quick{grid-template-columns:1fr 1fr;column-gap:1.1rem}
 form.quick>*{grid-column:1/-1}
 form.quick fieldset,form.quick .row{display:contents}
@@ -569,8 +567,9 @@ form.quick .fnav{justify-content:space-between}
 }
 
 /* ===== critique fixes: first screen, gallery filter, phone swipe rows, tap targets ===== */
-.hero::after{background:radial-gradient(ellipse at 50% 48%,rgba(2,31,21,.55),rgba(2,31,21,.14) 72%),linear-gradient(180deg,rgba(2,31,21,.08),rgba(2,31,21,.38))}
+.hero::after{background:radial-gradient(ellipse 62% 58% at 50% 50%,rgba(2,31,21,.46),rgba(2,31,21,.22) 62%,rgba(2,31,21,0))}
 .heroproof{margin-top:1.8rem;color:#fff;font-size:var(--fs-note);text-shadow:0 1px 3px rgba(2,31,21,.8),0 2px 14px rgba(2,31,21,.8)}
+.hero p.heroproof{width:fit-content;max-width:100%;margin-inline:auto;padding:.5rem 1rem;background:rgba(2,31,21,.62)}
 .heroproof span{color:var(--gold-light);letter-spacing:.15em;margin-right:.4rem}
 .heroproof b{display:inline-block;font-weight:400}
 .fdone .fnav{justify-content:flex-start}
@@ -580,7 +579,6 @@ form.quick .fnav{justify-content:space-between}
 .filters button{min-height:44px;padding:0 1.1rem;border:1px solid var(--line);background:#fff;color:var(--green);font:400 .875rem var(--sans);cursor:pointer}
 .filters button:hover{border-color:var(--gold)}
 .filters button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:var(--ivory)}
-.gal[data-look] .ph:not(.match){display:none}
 #enq{scroll-margin-top:96px}
 .faq details p{max-width:70ch}
 @media(max-width:900px){
@@ -627,15 +625,33 @@ form.quick .fnav{justify-content:space-between}
 h2+.rate{margin-top:1.6rem}
 /* gallery: one large photo, one wide, the rest small */
 .gal{grid-auto-flow:dense}
-.gal .ph:nth-child(3){grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
-.gal .ph:nth-child(7){grid-column:span 2;aspect-ratio:auto}
-.gal[data-look] .ph{grid-column:auto;grid-row:auto;aspect-ratio:4/5}
+.gal a.ph{display:block;cursor:zoom-in}
+.gal .ph[hidden]{display:none}
+.gal .ph.wide{grid-column:span 2;aspect-ratio:auto}
+.gal .ph.stage img{object-position:50% 76%}
+.gal[data-show] .ph.wide:not(.keep){grid-column:auto;aspect-ratio:4/5}
+.gal[data-show] .ph.stage img{object-position:50% 60%}
+.gal[data-count="3"]{grid-template-columns:repeat(3,1fr);max-width:860px;margin-inline:auto}
 @media(max-width:800px){
-  .gal .ph:nth-child(3){grid-row:auto;aspect-ratio:4/5}
-  .gal .ph:nth-child(7){grid-column:auto;aspect-ratio:4/5}
-  .gal .ph:nth-child(8){grid-column:span 2;aspect-ratio:8/5}
-  .gal[data-look] .ph{grid-column:auto;aspect-ratio:4/5}
+  .gal .ph.wide{aspect-ratio:8/5}
+  .gal[data-show] .ph.wide:not(.keep){aspect-ratio:4/5}
+  .gal[data-count="3"]{grid-template-columns:repeat(2,1fr)}
+  .gal[data-count="3"] .ph:not([hidden]):nth-child(8){grid-column:1/-1;justify-self:center;width:calc(50% - .4rem)}
 }
+@media(max-width:520px){.filters{display:grid;grid-template-columns:1fr 1fr}}
+/* enlarge view */
+.lb{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(2,31,21,.96);color:var(--ivory)}
+.lb::backdrop{background:rgba(2,31,21,.96)}
+.lb figure{margin:0;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.9rem;padding:4rem 1rem 5.5rem}
+.lb img{min-height:0;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.lb figcaption{font-size:var(--fs-note);text-align:center}
+.lb button{position:absolute;width:48px;height:48px;border:1px solid var(--gold);background:transparent;color:var(--ivory);font:400 1.7rem/1 var(--sans);cursor:pointer}
+.lb button:focus-visible{outline:2px solid var(--gold-light);outline-offset:3px}
+.lb-x{top:.8rem;right:.8rem}
+.lb-prev,.lb-next{bottom:1rem}
+.lb-prev{left:calc(50% - 60px)}
+.lb-next{left:calc(50% + 12px)}
+html.lb-open{overflow:hidden}
 /* left-aligned openings */
 #services h2,#services .lead,#process h2{text-align:left;margin-inline:0}
 #services h2{max-width:22ch}
@@ -653,11 +669,7 @@ h2+.rate{margin-top:1.6rem}
   #services .card:not(:first-child) .body{padding-top:0;justify-content:center}
 }
 /* steps: plain numbers */
-.step .n{font-size:1.35rem;font-style:normal}
 /* packages: ruled list instead of sparkle bullets */
-.pk ul{gap:0}
-.pk li{padding:.55rem 0;border-bottom:1px solid var(--line)}
-.pk li:last-child{border-bottom:0}
 /* FAQ: heading beside the questions on wide screens */
 @media(min-width:901px){
   #faq .wrap{display:grid;grid-template-columns:1fr 1.7fr;gap:4rem;align-items:start;text-align:left}
@@ -678,6 +690,53 @@ h2+.rate{margin-top:1.6rem}
 form.quick .fdone .fnav,.fdone .fnav{justify-content:flex-start}
 .fdone .fnav{margin-top:1.2rem}
 form{position:relative}
+/* packages by guest numbers (sample) */
+#packages{background:var(--ivory)}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:3.2rem;align-items:stretch}
+.plan{border-radius:6px;display:flex;flex-direction:column;align-items:center;background:#fff;border:1px solid rgba(197,160,89,.55);padding:2.4rem 1.6rem 1.8rem;text-align:center;color:var(--ink)}
+.plan.mid{background:var(--green);border-color:var(--green);color:var(--ivory);margin-block:-1.2rem;padding-block:3.6rem 3rem}
+.plan h3{font-size:1.7rem;color:var(--green)}
+.plan .suits{margin-top:.5rem;min-height:3em;max-width:26ch;font-size:var(--fs-note);line-height:1.5;color:var(--muted)}
+.plan .from{margin-top:1.2rem;padding-top:1.1rem;width:100%;border-top:1px solid var(--gold);font-family:var(--serif);font-size:2.8rem;line-height:1.1;font-variant-numeric:lining-nums}
+.plan .from span{font-family:var(--sans);font-size:var(--fs-note);color:var(--muted)}
+.plan .lead-in{align-self:stretch;margin-top:1.6rem;padding-top:1.4rem;border-top:1px solid var(--line);text-align:left;font-size:var(--fs-note);font-weight:500;color:var(--muted)}
+.plan ul{align-self:stretch;list-style:none;padding:0;margin:1.2rem 0 2.2rem;display:grid;gap:1.1rem;text-align:left}
+.plan li{position:relative;padding-left:2rem;font-size:1rem;line-height:1.5}
+.plan li::before{content:"";position:absolute;left:.35rem;top:.3em;width:.4rem;height:.8rem;border:solid var(--gold-text);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.plan .btn{margin-top:auto;align-self:stretch;text-align:center;background:transparent;border-color:var(--green);color:var(--green)}
+.plan .btn:hover{background:var(--green);color:#fff}
+.plan.mid h3{color:var(--ivory)}
+.plan.mid .lead-in{border-top-color:rgba(224,200,138,.35)}
+.plan.mid li::before{border-color:var(--gold-light)}
+.plan.mid .suits,.plan.mid .from span,.plan.mid .lead-in{color:var(--gold-light)}
+.plan.mid .btn{background:var(--gold);border-color:var(--gold);color:var(--green)}
+.plan.mid .btn:hover{background:var(--ivory);border-color:var(--ivory);color:var(--green)}
+.plan.mid :focus-visible{outline-color:var(--gold-light)}
+.extras{margin:3.4rem 0 0;border:0;padding:0}
+.extras legend{margin:0 auto 1.1rem;padding:0;line-height:1.2;text-align:center;font-family:var(--serif);font-size:1.7rem;color:var(--green)}
+.extras>div{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem}
+.add{position:relative;cursor:pointer}
+.add input{position:absolute;opacity:0;width:1px;height:1px}
+.add span{display:inline-flex;align-items:center;gap:.6rem;min-height:48px;padding:0 1.2rem;background:#fff;border:1px solid rgba(197,160,89,.55);color:var(--green)}
+.add span::before{content:"+";font-size:1.2rem;line-height:1;color:var(--gold-text)}
+.add input:checked+span{background:var(--green);border-color:var(--green);color:var(--ivory)}
+.add input:checked+span::before{content:"✓";color:var(--gold-light)}
+.add input:focus-visible+span{outline:2px solid var(--green);outline-offset:3px}
+.extras p{margin-top:.9rem;font-size:var(--fs-note);color:var(--muted)}
+.bespoke{display:flex;align-items:center;justify-content:space-between;gap:2rem;margin-top:2.6rem;padding:2rem;border-block:1px solid var(--gold);text-align:left}
+.bespoke h3{font-size:1.7rem;color:var(--green)}
+.bespoke p{margin-top:.4rem}
+.bespoke .btn{flex:none;background:var(--green);border-color:var(--green);color:#fff;text-align:center}
+.bespoke .btn:hover{background:var(--gold);border-color:var(--gold);color:var(--green)}
+#packages .pk-note{margin-top:1.4rem;color:var(--muted)}
+@media(max-width:900px){
+  .plans{grid-template-columns:1fr;max-width:420px;margin-inline:auto;margin-top:2.4rem}
+  .plan.mid{margin-block:0;padding-block:2.4rem 1.8rem}
+  .extras>div{display:grid;grid-template-columns:1fr 1fr;max-width:420px;margin-inline:auto}
+  .add span{display:flex;justify-content:center}
+  .bespoke{flex-direction:column;text-align:center;padding:1.8rem 0}
+  .bespoke .btn{align-self:stretch}
+}
 </style>
 </head>
 <body>
@@ -707,7 +766,7 @@ form{position:relative}
 <main id="top">
 <!-- HERO -->
 <section class="hero" style="padding:5rem 0">
-  <div class="ph"><picture><source media="(max-width:700px)" srcset="assets/video/hero-portrait.webp" width="480" height="720"><img class="heroposter" src="assets/video/hero.webp" alt="" width="1280" height="720" fetchpriority="high" decoding="async"></picture><video id="herovid" muted loop playsinline preload="none" aria-label="Draped wedding stage with floral arrangements, white sofa and chairs under purple lighting" width="1280" height="720" data-src="assets/video/hero.mp4" data-src-portrait="assets/video/hero-portrait.mp4"></video></div>
+  <div class="ph"><picture><source media="(max-width:700px)" srcset="assets/video/hero-portrait.webp" width="648" height="1080"><img class="heroposter" src="assets/video/hero.webp" alt="" width="1920" height="1080" fetchpriority="high" decoding="async"></picture><video id="herovid" muted loop playsinline preload="none" aria-label="A Nepali wedding: a white flower aisle leading to a red mandap, and the couple beneath it" width="1920" height="1080" data-src="assets/video/hero.mp4" data-src-portrait="assets/video/hero-portrait.mp4"></video></div>
   <button class="vidctl" id="vidctl" type="button" aria-label="Pause background video"><svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" fill="currentColor"/><rect x="9.5" y="2" width="3.5" height="12" fill="currentColor"/></svg><svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg></button>
   <div class="wrap" id="heroContent">
     <h1>Wedding and event décor, styled <em>around you</em></h1>
@@ -724,16 +783,18 @@ form{position:relative}
 <section class="gallery" id="gallery">
   <div class="wrap center">
     <h2 class="reveal">Stages, arches and entrances we've styled</h2>
-    <div class="filters" role="group" aria-label="Show photos by style"><button type="button" aria-pressed="true" data-look="">All</button><button type="button" aria-pressed="false" data-look="blush">Blush romance</button><button type="button" aria-pressed="false" data-look="gold">Gold and ivory</button><button type="button" aria-pressed="false" data-look="pastel">Pastel celebration</button></div>
+    <div class="filters" role="group" aria-label="Show photos by event"><button type="button" aria-pressed="true" data-show="">All</button><button type="button" aria-pressed="false" data-show="wedding">Weddings</button><button type="button" aria-pressed="false" data-show="nepali">Nepali ceremonies</button><button type="button" aria-pressed="false" data-show="birthday">Birthdays</button></div>
     <div class="gal">
-      <div class="ph t" data-looks="blush"><img src="assets/img/g1.webp" srcset="assets/img/g1-480.webp 480w, assets/img/g1.webp 750w" sizes="(max-width:800px) 46vw, 270px" alt="Floral pillar and white drapes with fairy lights" width="750" height="1000" loading="lazy" decoding="async"></div>
-      <div class="ph" data-looks="blush"><img src="assets/img/g2.webp" srcset="assets/img/g2-480.webp 480w, assets/img/g2.webp 750w" sizes="(max-width:800px) 46vw, 270px" alt="Rose arch framing a neon sign on a white backdrop" width="750" height="1000" loading="lazy" decoding="async"></div>
-      <div class="ph w" data-looks="gold"><img src="assets/img/g3.webp" srcset="assets/img/g3-900.webp 900w, assets/img/g3.webp 1400w" sizes="(max-width:800px) 100vw, 950px" alt="Floral ring arch with a gold chesterfield sofa and stone urns" width="1400" height="1050" loading="lazy" decoding="async"></div>
-      <div class="ph" data-looks="pastel"><img src="assets/img/g4.webp" srcset="assets/img/g4-480.webp 480w, assets/img/g4.webp 750w" sizes="(max-width:800px) 46vw, 270px" alt="Blue and white balloon arch with a birthday welcome sign" width="750" height="1000" loading="lazy" decoding="async"></div>
-      <div class="ph w" data-looks="blush"><img src="assets/img/celebrations.webp" alt="Pink flower wall with a gold ring and a Happy Birthday neon sign" width="825" height="1100" loading="lazy" decoding="async"></div>
-      <div class="ph t" data-looks="pastel"><img src="assets/img/g6.webp" srcset="assets/img/g6-480.webp 480w, assets/img/g6.webp 750w" sizes="(max-width:800px) 46vw, 270px" alt="Pastel flower wall draped in lilac fabric" width="750" height="1000" loading="lazy" decoding="async"></div>
-      <div class="ph" data-looks="blush gold"><img src="assets/img/g7.webp" srcset="assets/img/g7-480.webp 480w, assets/img/g7.webp 750w" sizes="(max-width:800px) 46vw, 760px" alt="Garden floral arch on a sunny lawn" width="750" height="1000" loading="lazy" decoding="async"></div>
-      <div class="ph" data-looks="pastel"><img src="assets/img/g8.webp" srcset="assets/img/g8-480.webp 480w, assets/img/g8.webp 750w" sizes="(max-width:800px) 46vw, 270px" alt="Pastel balloon arch with soft pink and blue lighting" width="750" height="1000" loading="lazy" decoding="async"></div>
+      <a class="ph wide stage" data-kind="wedding" data-caption="White and gold wedding stage" href="assets/img/w-white-stage-1500.webp"><img src="assets/img/w-white-stage-900.webp" srcset="assets/img/w-white-stage-480.webp 480w, assets/img/w-white-stage-900.webp 900w" sizes="(max-width:800px) 100vw, 560px" alt="Wedding stage with white flower garlands, gold chairs and a draped canopy" width="900" height="1200" loading="lazy" decoding="async"></a>
+      <a class="ph" data-kind="nepali" data-caption="Mehendi setting" href="assets/img/n-mehendi-1500.webp"><img src="assets/img/n-mehendi-900.webp" srcset="assets/img/n-mehendi-480.webp 480w, assets/img/n-mehendi-900.webp 900w" sizes="(max-width:800px) 46vw, 270px" alt="Mehendi setting with a flower arch, hanging tassels and embroidered cushions" width="900" height="1200" loading="lazy" decoding="async"></a>
+      <a class="ph" data-kind="birthday" data-caption="Black and gold birthday arch" href="assets/img/b-black-and-gold-1500.webp"><img src="assets/img/b-black-and-gold-900.webp" srcset="assets/img/b-black-and-gold-480.webp 480w, assets/img/b-black-and-gold-900.webp 900w" sizes="(max-width:800px) 46vw, 270px" alt="Black and gold balloon ring with a Happy Birthday neon sign" width="900" height="1200" loading="lazy" decoding="async"></a>
+      <a class="ph" data-kind="wedding" data-caption="Mr &amp; Mrs flower wall" href="assets/img/w-mr-and-mrs-1500.webp"><img src="assets/img/w-mr-and-mrs-900.webp" srcset="assets/img/w-mr-and-mrs-480.webp 480w, assets/img/w-mr-and-mrs-900.webp 900w" sizes="(max-width:800px) 46vw, 270px" alt="White flower wall with a Mr and Mrs neon sign, framed by red roses and pink drapes" width="900" height="1200" loading="lazy" decoding="async"></a>
+      <a class="ph" data-kind="nepali" data-caption="Red rose mandap" href="assets/img/n-mandap-1500.webp"><img src="assets/img/n-mandap-900.webp" srcset="assets/img/n-mandap-480.webp 480w, assets/img/n-mandap-900.webp 900w" sizes="(max-width:800px) 46vw, 270px" alt="Mandap with a canopy of red roses, red drapes and woven mats" width="900" height="1200" loading="lazy" decoding="async"></a>
+      <a class="ph" data-kind="birthday" data-caption="18th birthday" href="assets/img/b-eighteen-1500.webp"><img src="assets/img/b-eighteen-900.webp" srcset="assets/img/b-eighteen-480.webp 480w, assets/img/b-eighteen-900.webp 900w" sizes="(max-width:800px) 46vw, 270px" alt="Gold, black and bronze balloons beside light-up numbers 18" width="900" height="1200" loading="lazy" decoding="async"></a>
+      <a class="ph" data-kind="wedding" data-caption="Garden ceremony arch" href="assets/img/w-garden-arch-1500.webp"><img src="assets/img/w-garden-arch-900.webp" srcset="assets/img/w-garden-arch-480.webp 480w, assets/img/w-garden-arch-900.webp 900w" sizes="(max-width:800px) 46vw, 270px" alt="Arch of white and lilac flowers on a sunny lawn" width="900" height="1200" loading="lazy" decoding="async"></a>
+      <a class="ph" data-kind="nepali" data-caption="Mandap at a temple" href="assets/img/n-temple-mandap-1500.webp"><img src="assets/img/n-temple-mandap-900.webp" srcset="assets/img/n-temple-mandap-480.webp 480w, assets/img/n-temple-mandap-900.webp 900w" sizes="(max-width:800px) 46vw, 270px" alt="Red rose mandap with round floor cushions inside a temple" width="900" height="1371" loading="lazy" decoding="async"></a>
+      <a class="ph wide keep" data-kind="birthday" data-caption="First birthday" href="assets/img/b-first-birthday-1500.webp"><img src="assets/img/b-first-birthday-900.webp" srcset="assets/img/b-first-birthday-480.webp 480w, assets/img/b-first-birthday-900.webp 900w" sizes="(max-width:800px) 100vw, 560px" alt="Pink balloons and butterflies with light-up number 1 and ONE blocks" width="900" height="675" loading="lazy" decoding="async"></a>
+      <a class="ph" data-kind="wedding" data-caption="Ceiling drapes and starlit dance floor" href="assets/img/w-ceiling-drapes-1500.webp"><img src="assets/img/w-ceiling-drapes-900.webp" srcset="assets/img/w-ceiling-drapes-480.webp 480w, assets/img/w-ceiling-drapes-900.webp 900w" sizes="(max-width:800px) 46vw, 270px" alt="White ceiling drapes with festoon lights over a pink stage and a starlit dance floor" width="900" height="1283" loading="lazy" decoding="async"></a>
     </div>
     <p class="revmore"><a class="btn outline" href="https://www.instagram.com/sainoevents/" target="_blank" rel="noopener">View on Instagram</a></p>
   </div>
@@ -760,12 +821,12 @@ form{position:relative}
     <p class="lead reveal" style="margin-top:1rem">Flowers, stages, tables, lighting and drapery. We are based in Aldershot and work in Hampshire and across the UK.</p>
     <div class="cards">
       <article class="card reveal">
-        <div class="ph"><img src="assets/img/weddings.webp" alt="Barn wedding aisle lined with white chairs and gold floral stands" width="825" height="1100" loading="lazy" decoding="async"></div>
+        <div class="ph"><img src="assets/img/w-mr-and-mrs-900.webp" srcset="assets/img/w-mr-and-mrs-480.webp 480w, assets/img/w-mr-and-mrs-900.webp 900w" sizes="(max-width:900px) 92vw, 560px" alt="White flower wall with a Mr and Mrs neon sign, framed by red roses" width="900" height="1200" loading="lazy" decoding="async"></div>
         <div class="body"><span class="from">Bespoke wedding décor</span><h3>Weddings</h3><p>Elegant floral arrangements, table setups, lighting and drapery, planned for couples in Hampshire and across the UK.</p><a class="more" href="#enq">Get a quotation</a></div>
       </article>
       <article class="card reveal">
         <div class="ph"><img src="assets/img/engagements.webp" alt="Blush velvet sofa surrounded by roses and greenery" width="825" height="1100" loading="lazy" decoding="async"></div>
-        <div class="body"><span class="from">Birthday &amp; weaning packages from &pound;900</span><h3>Birthdays &amp; Celebrations</h3><p>Birthday, anniversary, baby shower and Christmas party designs, from intimate dinners to full-scale productions.</p><a class="more" href="#packages">See packages</a></div>
+        <div class="body"><span class="from">Parties &amp; family occasions</span><h3>Birthdays &amp; Celebrations</h3><p>Birthday, anniversary, baby shower and Christmas party designs, from intimate dinners to full-scale productions.</p><a class="more" href="#packages">See packages</a></div>
       </article>
       <article class="card reveal">
         <div class="ph"><img src="assets/img/g5.webp" srcset="assets/img/g5-600.webp 600w, assets/img/g5.webp 1050w" sizes="(max-width:900px) 92vw, 345px" alt="Stage with light blue drapes, floral garland and cream sofas" width="1050" height="1400" loading="lazy" decoding="async"></div>
@@ -776,6 +837,7 @@ form{position:relative}
       <div class="nepali">
         <h3>Nepali weddings and festivals</h3>
         <p>We style Nepali weddings and festivals alongside every other kind of celebration. Tell us about your ceremonies and traditions, and we will plan the décor around them.</p>
+        <a class="more" href="#gallery" data-show="nepali">See Nepali ceremony photos</a>
         <a class="more" href="#enq">Get a quotation</a>
       </div>
       <div class="also">
@@ -809,42 +871,64 @@ form{position:relative}
 
 <section id="packages">
   <div class="wrap center">
-    <h2 class="reveal">Birthday and weaning packages, from &pound;900</h2>
-    <p class="lead reveal" style="margin-top:1rem">Starting prices for birthdays and weaning ceremonies. Tell us your venue and guest numbers and we will quote for your day.</p>
-    <div class="pk-grid">
-      <article class="pk reveal">
-        <h3>Silver</h3><p class="guests">Up to 100 guests</p>
-        <div class="price"><small>Starting from</small><b>&pound;900</b></div>
-        <ul><li>Basic stage decoration</li><li>Small centrepiece</li><li>Entrance gate</li></ul>
-        <a class="btn" href="#enq" data-pkg="Silver (from £900, up to 100 guests)">Get a quotation</a>
+    <h2 class="reveal">Choose how much we style</h2>
+    <p class="lead reveal" style="margin-top:1rem">Start with one focal point, dress the whole reception, or have us style the ceremony too.</p>
+    <div class="plans">
+      <article class="plan reveal">
+        <h3>Stage &amp; Backdrop</h3>
+        <p class="suits">Birthdays, weaning ceremonies and smaller parties</p>
+        <p class="from"><span>from</span> &pound;900</p>
+        <p class="lead-in">Included</p>
+        <ul><li>Stage or backdrop decoration</li><li>Flower or balloon arrangements</li><li>Cake table styling</li><li>Welcome sign</li></ul>
+        <a class="btn" href="#enq" data-pkg="Stage &amp; Backdrop">Enquire about this</a>
       </article>
-      <article class="pk reveal">
-        <h3>Gold</h3><p class="guests">Up to 200 guests</p>
-        <div class="price"><small>Starting from</small><b>&pound;1,200</b></div>
-        <ul><li>Stage decoration</li><li>Table centrepiece</li><li>Tablecover, chair cover and sashes</li><li>Entrance gate</li><li>Photo station</li><li>Welcome signage</li></ul>
-        <a class="btn" href="#enq" data-pkg="Gold (from £1,200, up to 200 guests)">Get a quotation</a>
+      <article class="plan mid reveal">
+        <h3>Reception Styling</h3>
+        <p class="suits">Receptions, anniversaries and company dinners</p>
+        <p class="from"><span>from</span> &pound;1,200</p>
+        <p class="lead-in">Everything in Stage &amp; Backdrop, plus</p>
+        <ul><li>Entrance arch</li><li>Top table styling</li><li>Guest table centrepieces</li><li>Table covers, chair covers and sashes</li><li>Photo station</li></ul>
+        <a class="btn" href="#enq" data-pkg="Reception Styling">Enquire about this</a>
       </article>
-      <article class="pk reveal">
-        <h3>Platinum</h3><p class="guests">Up to 300 guests</p>
-        <div class="price"><small>Starting from</small><b>&pound;1,800</b></div>
-        <ul><li>Premium floral backdrop</li><li>Premium stage decoration</li><li>Table centrepiece</li><li>Tablecover, chair cover and sashes</li><li>Entrance gate</li><li>Floral photo station</li><li>Welcome signage</li><li>Carpet runner</li></ul>
-        <a class="btn" href="#enq" data-pkg="Platinum (from £1,800, up to 300 guests)">Get a quotation</a>
+      <article class="plan reveal">
+        <h3>Complete Venue</h3>
+        <p class="suits">Weddings and Nepali ceremonies</p>
+        <p class="from"><span>from</span> &pound;1,800</p>
+        <p class="lead-in">Everything in Reception Styling, plus</p>
+        <ul><li>Ceremony arch or mandap</li><li>Aisle runner and aisle flowers</li><li>Ceiling drapes and lighting</li><li>Premium floral stage backdrop</li></ul>
+        <a class="btn" href="#enq" data-pkg="Complete Venue">Enquire about this</a>
       </article>
     </div>
-    <p class="pk-note reveal">Prices are starting prices. Your final quotation depends on your venue, date and the details you choose.</p>
-    <p class="pk-add reveal">Want something from a higher package, or something different? <a href="#enq" class="more" style="border-bottom:1px solid var(--gold)">Ask us to customise it</a></p>
+    <fieldset class="extras reveal">
+      <legend>Add other services to any package</legend>
+      <div><label class="add"><input type="checkbox" class="addon" value="Catering"><span>Catering</span></label><label class="add"><input type="checkbox" class="addon" value="LED screens"><span>LED screens</span></label><label class="add"><input type="checkbox" class="addon" value="Sound"><span>Sound</span></label><label class="add"><input type="checkbox" class="addon" value="Fireworks"><span>Fireworks</span></label></div>
+      <p>Your choices are added to the enquiry form. Extras are quoted for your event.</p>
+    </fieldset>
+    <div class="bespoke reveal">
+      <div><h3>Want something of your own?</h3><p>Mix items from any package, or tell us your theme and traditions and we will plan around them.</p></div>
+      <a class="btn" href="#enq" data-pkg="Bespoke">Ask for a bespoke quotation</a>
+    </div>
+    <p class="pk-note reveal">Prices are starting prices. Your quotation depends on your venue, date, number of tables and the details you choose.</p>
   </div>
 </section>
 
 <!-- PROCESS -->
 <section id="process">
-  <div class="wrap center">
-    <h2 class="reveal">From first message to the day itself</h2>
-    <div class="steps" style="text-align:left">
-      <div class="step reveal"><div class="n">1.</div><h3>Get a quotation</h3><p>Tell us your date, ideas and budget using the form below.</p></div>
-      <div class="step reveal"><div class="n">2.</div><h3>Plan together</h3><p>We shape the style and layout around your venue and your story.</p></div>
-      <div class="step reveal"><div class="n">3.</div><h3>We build it</h3><p>Our team sources, styles and sets up the details.</p></div>
-      <div class="step reveal"><div class="n">4.</div><h3>Enjoy the day</h3><p>You arrive to a styled venue and enjoy your celebration.</p></div>
+  <div class="wrap">
+    <h2 class="reveal">Your traditions, your colours, your day</h2>
+    <p class="lead reveal">No two families celebrate the same way, so we start by listening.</p>
+    <div class="story">
+      <figure class="reveal"><img src="assets/img/n-mehendi-900.webp" srcset="assets/img/n-mehendi-480.webp 480w, assets/img/n-mehendi-900.webp 900w, assets/img/n-mehendi-1500.webp 1500w" sizes="(max-width:900px) 92vw, 480px" width="900" height="1200" loading="lazy" decoding="async" alt="Mehendi stage with a flower arch, bright drapes and embroidered cushions"></figure>
+      <ol>
+        <li class="reveal"><span class="n" aria-hidden="true">1</span><h3>Tell us your story</h3><p>Your date, your ideas, even a photo you saved. No plan yet? We can start with a chat.</p></li>
+        <li class="reveal"><span class="n" aria-hidden="true">2</span><h3>We design it around you</h3><p>Your venue, colours and traditions shape the ideas. You choose, and your quotation shows the price of each item.</p></li>
+        <li class="reveal"><span class="n" aria-hidden="true">3</span><h3>We bring it to life</h3><p>Our team prepares and sets up the details, so you can look after your family and guests.</p></li>
+        <li class="reveal"><span class="n" aria-hidden="true">4</span><h3>Walk in and feel it&rsquo;s yours</h3><p>See your ideas around you and enjoy the day with the people you love.</p></li>
+      </ol>
+    </div>
+    <div class="story-end reveal">
+      <p>Want to take it further? Add catering, LED screens, sound or fireworks.</p>
+      <a class="btn solid" href="#enq">Tell us about your day</a>
     </div>
   </div>
 </section>
@@ -857,8 +941,8 @@ form{position:relative}
       <details><summary>Where do you work?</summary><p>We are based in Aldershot, Hampshire, and serve clients across the UK.</p></details>
       <details><summary>What kinds of events do you decorate?</summary><p>Weddings, including Nepali weddings, festivals, birthdays, anniversaries, baby showers, Christmas parties, corporate events and themed events.</p></details>
       <details><summary>What does your décor service include?</summary><p>Full-service decoration, including floral arrangements, table setups, chair covers, lighting, drapery, props and custom backdrops. Catering, LED screens, sound and fireworks are also available.</p></details>
-      <details><summary>How much does it cost?</summary><p>Birthday and weaning packages start from £900 (Silver, up to 100 guests), £1,200 (Gold, up to 200) and £1,800 (Platinum, up to 300). Every event is different, so your final quotation depends on your venue, date and choices. Weddings and other events are quoted individually, so please get in touch.</p></details>
-      <details><summary>How do I get in touch?</summary><p>Call 07715 389 859 or email sainoevents@gmail.com. Our working hours are 8.00am to 5.00pm.</p></details>
+      <details><summary>How much does it cost?</summary><p>We have three levels of décor, from a stage and backdrop to the whole venue, with starting prices in the Packages section, and bespoke quotations if you want something different. Your quotation depends on your venue, date, number of tables and the details you choose.</p></details>
+      <details><summary>How do I get in touch?</summary><p>Call <a href="tel:+447715389859">07715 389 859</a> or email <a href="mailto:sainoevents@gmail.com">sainoevents@gmail.com</a>. Our working hours are 8.00am to 5.00pm.</p></details>
     </div>
   </div>
 </section>
@@ -879,35 +963,45 @@ form{position:relative}
       </ul>
     </div>
     <form id="enq" class="reveal quick" novalidate aria-label="Enquiry form">
-      <div class="fq" id="fq"><h3>Get a quotation</h3><p>Just the basics. You can add more details if you like.</p><p class="qpkg" id="qpkg" hidden></p></div>
+      <div class="fq" id="fq"><h3>Get a quotation</h3><p>Just the basics. You can add more details if you like.</p></div>
+      <div class="fpick" id="fpick">
+        <label>Package (optional)<select name="pkg"><option value="">Not sure yet</option><option>Stage &amp; Backdrop</option><option>Reception Styling</option><option>Complete Venue</option><option>Bespoke</option></select></label>
+        <div class="pinfo" id="pinfo" hidden></div>
+        <div class="grp"><span class="gl">Extra services (optional)</span><div class="chips" role="group"><label class="chip"><input type="checkbox" name="extra" value="Catering"><span>Catering</span></label><label class="chip"><input type="checkbox" name="extra" value="LED screens"><span>LED screens</span></label><label class="chip"><input type="checkbox" name="extra" value="Sound"><span>Sound</span></label><label class="chip"><input type="checkbox" name="extra" value="Fireworks"><span>Fireworks</span></label></div></div>
+      </div>
       <div class="fbar" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
       <p class="fnote" id="fnote" aria-live="polite">Step 1 of 4 · About you</p>
+      <p class="qpkg" id="qpkg" hidden></p>
       <fieldset data-step="1" data-title="About you"><legend>About you</legend>
         <div class="row"><label class="q1">Your name *<input name="name" type="text" required autocomplete="name" maxlength="80"><em class="err" data-for="name"></em></label><label class="more">Partner or co-host (optional)<input name="partner" type="text" maxlength="80"><em class="err" data-for="partner"></em></label></div>
         <div class="row"><label class="q3">Email *<input name="email" type="email" required autocomplete="email" maxlength="120" spellcheck="false" autocapitalize="off"><em class="err" data-for="email"></em></label><label class="q2">Phone or WhatsApp *<input name="phone" type="tel" required placeholder="+44 …" autocomplete="tel" maxlength="30"><em class="err" data-for="phone"></em></label></div>
-        <div class="grp more"><span class="gl">Best way to reach you *</span><div class="chips" role="group"><label class="chip"><input type="radio" name="contact" value="Phone call"><span>Phone call</span></label><label class="chip"><input type="radio" name="contact" value="WhatsApp"><span>WhatsApp</span></label><label class="chip"><input type="radio" name="contact" value="Email"><span>Email</span></label></div><em class="err" data-for="contact"></em></div>
+        <div class="grp more"><span class="gl">Best way to reach you</span><div class="chips" role="group"><label class="chip"><input type="radio" name="contact" value="Phone call"><span>Phone call</span></label><label class="chip"><input type="radio" name="contact" value="WhatsApp"><span>WhatsApp</span></label><label class="chip"><input type="radio" name="contact" value="Email"><span>Email</span></label></div><em class="err" data-for="contact"></em></div>
       </fieldset>
       <fieldset data-step="2" data-title="Your event" hidden><legend>Your event</legend>
-        <div class="row"><label class="q4">Event type *<select name="type" required><option value="">Select…</option><option>Wedding</option><option>Birthday</option><option>Weaning ceremony</option><option>Anniversary</option><option>Baby shower</option><option>Christmas party</option><option>Corporate event</option><option>Themed event</option><option>Something else</option></select><em class="err" data-for="type"></em></label><label class="q5">Event date *<input name="date" type="date" required><em class="err" data-for="date"></em></label></div>
+        <div class="row"><label class="q4">Event type *<select name="type" required><option value="">Select…</option><option>Wedding</option><option>Nepali wedding or ceremony</option><option>Birthday</option><option>Weaning ceremony</option><option>Anniversary</option><option>Baby shower</option><option>Festival or community event</option><option>Christmas party</option><option>Corporate event</option><option>Themed event</option><option>Something else</option></select><em class="err" data-for="type"></em></label><label class="q5">Event date *<input name="date" type="date" required><em class="err" data-for="date"></em></label></div>
         <label class="inl q7"><input type="checkbox" name="flex"><span>My date is flexible, or still an estimate</span></label>
-        <div class="row"><label class="q6">Venue or area<input name="venue" type="text" maxlength="120" placeholder="Or type 'not decided yet'"><em class="err" data-for="venue"></em></label><label class="more">Guests (approx.) *<select name="guests" required><option value="">Select…</option><option>Under 30</option><option>30 to 60</option><option>60 to 100</option><option>100 to 200</option><option>200 to 350</option><option>350+</option><option>Not sure yet</option></select><em class="err" data-for="guests"></em></label></div>
+        <div class="row"><label class="q6">Venue or area<input name="venue" type="text" maxlength="120" placeholder="Or type 'not decided yet'"><em class="err" data-for="venue"></em></label><label class="more">Guests (approx.)<select name="guests"><option value="">Select…</option><option>Under 30</option><option>30 to 60</option><option>61 to 100</option><option>101 to 200</option><option>201 to 350</option><option>More than 350</option><option>Not sure yet</option></select><em class="err" data-for="guests"></em></label></div>
         <div class="grp more"><span class="gl">Is the venue booked?</span><div class="chips" role="group"><label class="chip"><input type="radio" name="booked" value="Yes"><span>Yes</span></label><label class="chip"><input type="radio" name="booked" value="Not yet"><span>Not yet</span></label><label class="chip"><input type="radio" name="booked" value="Need help finding one"><span>Need help finding one</span></label></div></div>
       </fieldset>
       <fieldset data-step="3" data-title="Your vision" hidden><legend>Your vision</legend>
         <div class="grp"><span class="gl">What would you like help with?</span><div class="chips" role="group"><label class="chip"><input type="checkbox" name="svc" value="Full-service decoration"><span>Full-service decoration</span></label><label class="chip"><input type="checkbox" name="svc" value="Floral arrangements"><span>Floral arrangements</span></label><label class="chip"><input type="checkbox" name="svc" value="Table setups"><span>Table setups</span></label><label class="chip"><input type="checkbox" name="svc" value="Chair covers"><span>Chair covers</span></label><label class="chip"><input type="checkbox" name="svc" value="Lighting &amp; drapery"><span>Lighting &amp; drapery</span></label><label class="chip"><input type="checkbox" name="svc" value="Props &amp; custom backdrops"><span>Props &amp; custom backdrops</span></label><label class="chip"><input type="checkbox" name="svc" value="Event planning (all-in-one)"><span>Event planning (all-in-one)</span></label><label class="chip"><input type="checkbox" name="svc" value="Not sure yet"><span>Not sure yet</span></label></div></div>
-        <label>Package you are interested in<select name="pkg"><option value="">Not sure yet</option><option>Silver (from £900, up to 100 guests)</option><option>Gold (from £1,200, up to 200 guests)</option><option>Platinum (from £1,800, up to 300 guests)</option></select></label>
-        <div class="row"><label>Approx. budget<select name="budget"><option value="">Select…</option><option>Under £2,000</option><option>£2,000 to £5,000</option><option>£5,000 to £10,000</option><option>£10,000 to £20,000</option><option>£20,000+</option><option>Not sure yet</option></select><em class="err" data-for="budget"></em></label><label>Colours or style<input name="style" type="text" maxlength="120" placeholder="e.g. blush &amp; gold, modern, traditional"><em class="err" data-for="style"></em></label></div>
+        
+        <div class="row"><label>Approx. budget<select name="budget"><option value="">Select…</option><option>Under £1,000</option><option>£1,000 to £2,000</option><option>£2,000 to £5,000</option><option>£5,000 to £10,000</option><option>£10,000 to £20,000</option><option>£20,000+</option><option>Not sure yet</option></select><em class="err" data-for="budget"></em></label><label>Colours or style<input name="style" type="text" maxlength="120" placeholder="e.g. blush &amp; gold, modern, traditional"><em class="err" data-for="style"></em></label></div>
         <label>Inspiration link (optional)<input name="inspo" type="text" inputmode="url" autocapitalize="off" spellcheck="false" maxlength="500" placeholder="Pinterest, Instagram…"><em class="err" data-for="inspo"></em></label>
         <label>Your vision, must-haves or worries<textarea name="msg" rows="4" maxlength="2000" placeholder="Tell us what would make the day perfect"></textarea></label>
       </fieldset>
       <fieldset data-step="4" data-title="Let's meet" hidden><legend>Let's meet</legend>
-        <div class="grp"><span class="gl">How would you like to meet? *</span><div class="chips" role="group"><label class="chip"><input type="radio" name="meet" value="Phone call"><span>Phone call</span></label><label class="chip"><input type="radio" name="meet" value="Video call"><span>Video call</span></label><label class="chip"><input type="radio" name="meet" value="In person"><span>In person</span></label></div><em class="err" data-for="meet"></em></div>
+        <div class="grp"><span class="gl">How would you like to meet?</span><div class="chips" role="group"><label class="chip"><input type="radio" name="meet" value="Phone call"><span>Phone call</span></label><label class="chip"><input type="radio" name="meet" value="Video call"><span>Video call</span></label><label class="chip"><input type="radio" name="meet" value="In person"><span>In person</span></label></div><em class="err" data-for="meet"></em></div>
         <div class="row"><label>Preferred day<input name="mdate" type="date"><em class="err" data-for="mdate"></em></label><label>Best time<select name="mtime"><option value="">Select…</option><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Weekend</option></select><em class="err" data-for="mtime"></em></label></div>
         <label>How did you hear about us?<select name="heard"><option value="">Select…</option><option>Instagram</option><option>Facebook</option><option>Google</option><option>Friend or family</option><option>Saw our work at an event</option><option>Other</option></select><em class="err" data-for="heard"></em></label>
       </fieldset>
       <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
       <p class="ferr" id="ferr" role="alert" hidden>Sorry, your enquiry did not send. Please try again, or call us on <a href="tel:+447715389859">07715 389 859</a>.</p>
-      <div class="fconsent" id="fconsent"><label class="inl"><input type="checkbox" name="consent" required><span>I agree Saino Events can contact me about this enquiry. *</span></label><em class="err" data-for="consent"></em></div>
+      <div class="fconsent" id="fconsent">
+        <label class="inl"><input type="checkbox" name="consent" required><span>I agree to the <a href="terms.html" target="_blank" rel="noopener">Terms and Privacy Notice</a>. *</span></label><em class="err" data-for="consent"></em>
+        <label class="inl"><input type="checkbox" name="nomarketing"><span>Don't send me Saino Events offers by email or text.</span></label>
+      </div>
+      <noscript><p>This form needs JavaScript. Please call or WhatsApp us on 07715 389 859, or email sainoevents@gmail.com.</p></noscript>
       <div class="fnav"><button class="btn" type="button" id="fback" hidden>Back</button><button class="linkbtn" type="button" id="fmore">Add more details (optional)</button><button class="btn solid" type="button" id="fnext" hidden>Next</button><button class="btn solid" type="submit" id="fsend">Send enquiry</button></div>
       <div class="fdone" id="fdone" hidden role="status"><h3>Thank you, <span id="dname"></span>.</h3><p>We have your enquiry and will be in touch to talk about your event.</p><p>Need us sooner? Call or send us a WhatsApp message.</p><div class="fnav"><a class="btn" href="tel:+447715389859">Call us</a><a class="btn" href="https://wa.me/447715389859" target="_blank" rel="noopener">WhatsApp</a></div><div class="fnav"><button class="linkbtn" type="button" id="dnew">Send another enquiry</button></div><p class="demo" id="dpreview" hidden>Preview copy: enquiries are not being received yet.</p></div>
     </form>
@@ -924,9 +1018,10 @@ form{position:relative}
         <li><a href="#moments">Videos</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#packages">Packages</a></li><li><a href="#faq">FAQ</a></li></ul></div>
       <div><h4>Contact</h4><ul><li><a href="tel:+447715389859">07715 389 859</a></li><li><a href="https://wa.me/447715389859?text=Hi%20Saino%20Events%2C%20I%27d%20like%20to%20enquire%20about%20decorating%20my%20event." target="_blank" rel="noopener">WhatsApp us</a></li><li><a href="mailto:sainoevents@gmail.com">sainoevents@gmail.com</a></li><li>Aldershot, Hampshire</li></ul></div>
     </div>
-    <div class="copy"><span>© <span id="yr"></span> Saino Events. All rights reserved.</span><span class="soc"><a href="https://www.instagram.com/sainoevents/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a><a href="https://www.facebook.com/profile.php?id=100089305625331" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="https://www.tiktok.com/@sainoevents" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.3 2.6 2 4.3 5 4.5"/></svg></a><a href="https://wa.me/447715389859?text=Hi%20Saino%20Events%2C%20I%27d%20like%20to%20enquire%20about%20decorating%20my%20event." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path transform="translate(7.1 7.1) scale(.42)" stroke-width="3.6" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></span></div>
+    <div class="copy"><span>© <span id="yr"></span> Saino Events. All rights reserved. <a class="legal" href="terms.html">Terms and privacy</a></span><span class="soc"><a href="https://www.instagram.com/sainoevents/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a><a href="https://www.facebook.com/profile.php?id=100089305625331" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="https://www.tiktok.com/@sainoevents" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.3 2.6 2 4.3 5 4.5"/></svg></a><a href="https://wa.me/447715389859?text=Hi%20Saino%20Events%2C%20I%27d%20like%20to%20enquire%20about%20decorating%20my%20event." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path transform="translate(7.1 7.1) scale(.42)" stroke-width="3.6" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></span></div>
   </div>
 </footer>
+<dialog class="lb" id="lb" aria-label="Photo viewer"><figure><img alt=""><figcaption aria-live="polite"></figcaption></figure><button type="button" class="lb-x" aria-label="Close photo">&#215;</button><button type="button" class="lb-prev" aria-label="Previous photo">&#8249;</button><button type="button" class="lb-next" aria-label="Next photo">&#8250;</button></dialog>
 
 
 <script>
@@ -977,8 +1072,8 @@ if('IntersectionObserver' in window){
   document.querySelectorAll('.reveal,.gal').forEach(function(el){io.observe(el)});
 }else{document.querySelectorAll('.reveal,.gal .ph,.feature .ph').forEach(function(el){el.classList.add('in')})}
 
-/* enquiry form (demo: nothing is sent; summary can be copied).
-   A quick form comes first (name, phone, email, event, date, venue); "Add more details" opens the full 4-step version. */
+/* enquiry form. A quick form comes first (package, name, phone, email, event, date, venue);
+   "Add more details" opens the full 4-step version. Nothing is sent until ENQUIRY_ENDPOINT is set. */
 (function(){
   var f=document.getElementById('enq'),steps=[].slice.call(f.querySelectorAll('fieldset')),i=0,mode='quick',bars=f.querySelectorAll('.fbar span');
   var back=document.getElementById('fback'),next=document.getElementById('fnext'),send=document.getElementById('fsend'),more=document.getElementById('fmore'),note=document.getElementById('fnote'),done=document.getElementById('fdone'),consentBox=document.getElementById('fconsent'),fq=document.getElementById('fq');
@@ -990,49 +1085,71 @@ if('IntersectionObserver' in window){
   function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
   var today=iso(new Date());f.date.min=today;f.mdate.min=today;
   var sending=false;
+  /* package and extras: names, prices and contents are read from the package cards, so they are edited in one place */
+  var pick=document.getElementById('fpick'),info=document.getElementById('pinfo'),summary=document.getElementById('qpkg'),addons=[].slice.call(document.querySelectorAll('.addon')),plans={};
+  [].slice.call(document.querySelectorAll('.plan')).forEach(function(c){var name=c.querySelector('h3').textContent.trim();
+    plans[name]={from:c.querySelector('.from').textContent.replace(/from/i,'').trim(),lead:c.querySelector('.lead-in').textContent.trim(),items:[].slice.call(c.querySelectorAll('li')).map(function(l){return l.textContent})}});
+  [].slice.call(f.pkg.options).forEach(function(o){var k=plans[o.text];if(k){o.value=o.text;o.text=o.value+' (from '+k.from+')'}});
+  function choice(){
+    var name=f.pkg.value,k=plans[name],extras=vals('extra');
+    info.hidden=!k;info.textContent='';
+    if(k){var h=document.createElement('p');h.textContent=k.lead==='Included'?'Included':k.lead+':';var ul=document.createElement('ul');k.items.forEach(function(t){var li=document.createElement('li');li.textContent=t;ul.appendChild(li)});info.appendChild(h);info.appendChild(ul)}
+    var parts=[];if(name)parts.push(name+(k?' (from '+k.from+')':''));if(extras)parts.push('Extras: '+extras);
+    summary.textContent='Your choice: '+parts.join('. ');
+    summary.hidden=mode==='quick'||i===2||!parts.length||!done.hidden;
+  }
+  /* the ticks under the packages and in the form are the same choice */
+  addons.forEach(function(a){a.addEventListener('change',function(){var b=f.querySelector('[name=extra][value="'+a.value+'"]');b.checked=a.checked;choice()})});
+  f.addEventListener('change',function(e){
+    if(e.target.name==='extra')addons.forEach(function(a){if(a.value===e.target.value)a.checked=e.target.checked});
+    if(e.target.name==='extra'||e.target.name==='pkg')choice();
+  });
+  /* an error disappears as soon as its field is changed */
+  function unflag(e){var n=e.target.name;if(n==='flex')n='date';if(n)err(n,'')}
+  f.addEventListener('input',unflag);f.addEventListener('change',unflag);
   function err(n,m){var e=f.querySelector('.err[data-for="'+n+'"]');if(e){e.textContent=m||'';e.classList.toggle('on',!!m)}var t=target(n);if(t){if(m)t.setAttribute('aria-invalid','true');else t.removeAttribute('aria-invalid');if(t.classList)t.classList.toggle('bad',!!m)}}
   function chk(n){return !!f.querySelector('input[name="'+n+'"]:checked')}
-  /* k = step index; quick = skip the fields the quick form does not ask for */
-  function valid(k,quick){
-    var ok=true,first=null;function bad(n,m){err(n,m);ok=false;if(!first){var t=target(n);first=t&&t.getAttribute('role')==='group'?t.querySelector('input'):t}}
+  var AGREE='Please tick to agree to the Terms and Privacy Notice.';
+  /* k = step index; only name, email, phone, event type, date and the terms are required */
+  function valid(k){
+    var ok=true,first=null;function bad(n,m){err(n,m);ok=false;if(!first)first=target(n)}
     if(k===0){
-      ['name','email','phone'].forEach(function(n){err(n,'')});err('contact','');
+      ['name','email','phone'].forEach(function(n){err(n,'')});
       if(!f.name.value.trim())bad('name','Please enter your name.');
       if(!/^\S+@\S+\.\S+$/.test(f.email.value.trim()))bad('email','Please enter a valid email.');
-      if(f.phone.value.replace(/\D/g,'').length<7)bad('phone','Please enter a phone or WhatsApp number.');
-      if(!quick&&!chk('contact'))bad('contact','Please choose how to reach you.');
+      if(!/^[+()\d\s.-]+$/.test(f.phone.value.trim())||f.phone.value.replace(/\D/g,'').length<7)bad('phone','Please enter a phone or WhatsApp number.');
     }
     if(k===1){
-      ['type','date','guests'].forEach(function(n){err(n,'')});
+      ['type','date'].forEach(function(n){err(n,'')});
       if(!f.type.value)bad('type','Please choose an event type.');
       if(!f.date.value&&!f.flex.checked)bad('date','Please pick a date, or tick "my date is flexible".');
       else if(f.date.value&&f.date.value<today)bad('date','That date has passed. Please choose a date from today onwards.');
-      if(!quick&&!f.guests.value)bad('guests','Please choose a guest range.');
     }
     if(k===3){
-      err('meet','');err('mdate','');err('consent','');
-      if(!chk('meet'))bad('meet','Please choose how you would like to meet.');
+      err('mdate','');err('consent','');
       if(f.mdate.value&&f.mdate.value<today)bad('mdate','Please choose a day from today onwards.');
       else if(f.mdate.value&&f.date.value&&f.mdate.value>f.date.value)bad('mdate','Please choose a day before your event.');
-      if(!f.consent.checked)bad('consent','Please tick to let us contact you.');
+      if(!f.consent.checked)bad('consent',AGREE);
     }
     if(first&&first.focus)first.focus();return ok;
   }
   /* quick form: later step checked first so focus lands on the earliest field with a problem */
   function validQuick(){
-    var ok1=valid(1,true),ok0=valid(0,true),ok2=true;err('consent','');
-    if(!f.consent.checked){err('consent','Please tick to let us contact you.');ok2=false;if(ok0&&ok1)f.consent.focus()}
+    var ok1=valid(1),ok0=valid(0),ok2=true;err('consent','');
+    if(!f.consent.checked){err('consent',AGREE);ok2=false;if(ok0&&ok1)f.consent.focus()}
     return ok0&&ok1&&ok2;
   }
   function quickView(focus){
     mode='quick';i=0;f.classList.add('quick');
+    fq.parentNode.insertBefore(pick,fq.nextSibling);pick.hidden=false;
     steps.forEach(function(s,k){s.hidden=k>1});
     back.hidden=true;next.hidden=true;send.hidden=false;more.hidden=false;consentBox.hidden=false;fq.hidden=false;
-    if(focus)f.name.focus();
+    choice();if(focus)f.name.focus();
   }
   function show(n,focus){
     mode='full';f.classList.remove('quick');fq.hidden=true;more.hidden=true;
     i=n;steps.forEach(function(s,k){s.hidden=k!==n});
+    steps[2].insertBefore(pick,steps[2].querySelector('legend').nextSibling);pick.hidden=false;choice();
     bars.forEach(function(b,k){b.classList.toggle('on',k<=n)});
     note.textContent='Step '+(n+1)+' of 4 · '+steps[n].dataset.title;
     back.hidden=false;back.textContent=n===0?'Quick form':'Back';next.hidden=n===3;send.hidden=n!==3;consentBox.hidden=n!==3;
@@ -1047,18 +1164,21 @@ if('IntersectionObserver' in window){
   /* ===== LAUNCH: set this to the CRM address that stores the enquiry and sends the emails. =====
      While it is empty nothing is sent and the thank-you screen says it is a preview copy. */
   var ENQUIRY_ENDPOINT='';
+  var TERMS_VERSION='draft-2026-12-08-b';/* change whenever terms.html changes */
   var ferr=document.getElementById('ferr'),sendLabel=send.textContent;
   function payload(){
     var d={form:mode,sentAt:new Date().toISOString(),page:location.href.split('#')[0]};
     ['name','partner','email','phone','type','date','venue','guests','pkg','budget','style','inspo','msg','mdate','mtime','heard'].forEach(function(n){d[n]=f[n].value.trim()});
     d.flexibleDate=f.flex.checked;d.replyBy=vals('contact');d.venueBooked=vals('booked');d.services=vals('svc');d.meeting=vals('meet');
+    d.pkgFrom=plans[f.pkg.value]?plans[f.pkg.value].from:'';d.extras=vals('extra');
     d.consent=f.consent.checked;d.consentText=f.consent.parentNode.textContent.replace(/\*/g,'').trim();
+    d.marketingOptOut=f.nomarketing.checked;d.marketingText=f.nomarketing.parentNode.textContent.trim();d.termsVersion=TERMS_VERSION;
     return d;
   }
   function showDone(){
     document.getElementById('dname').textContent=f.name.value.trim().split(' ')[0];
     document.getElementById('dpreview').hidden=!!ENQUIRY_ENDPOINT;
-    steps.forEach(function(s){s.hidden=true});back.hidden=next.hidden=send.hidden=more.hidden=true;f.querySelector('.fnav').hidden=true;note.hidden=true;consentBox.hidden=true;fq.hidden=true;
+    steps.forEach(function(s){s.hidden=true});back.hidden=next.hidden=send.hidden=more.hidden=true;f.querySelector('.fnav').hidden=true;note.hidden=true;consentBox.hidden=true;fq.hidden=true;pick.hidden=true;summary.hidden=true;
     bars.forEach(function(b){b.classList.add('on')});done.hidden=false;done.querySelector('h3').setAttribute('tabindex','-1');done.querySelector('h3').focus();
   }
   function failed(){sending=false;send.removeAttribute('aria-disabled');send.textContent=sendLabel;ferr.hidden=false}
@@ -1073,7 +1193,19 @@ if('IntersectionObserver' in window){
       .then(function(r){clearTimeout(timer);if(!r.ok)throw new Error(r.status);send.textContent=sendLabel;showDone()})
       .catch(function(){clearTimeout(timer);failed()});
   });
-  document.getElementById('dnew').onclick=function(){f.reset();ferr.hidden=true;sending=false;send.removeAttribute('aria-disabled');done.hidden=true;note.hidden=false;f.querySelector('.fnav').hidden=false;[].slice.call(f.querySelectorAll('.err')).forEach(function(e){e.classList.remove('on');e.textContent=''});[].slice.call(f.querySelectorAll('[aria-invalid]')).forEach(function(x){x.removeAttribute('aria-invalid');if(x.classList)x.classList.remove('bad')});var q=document.getElementById('qpkg');if(q)q.hidden=true;quickView(true)};
+  function again(){
+    f.reset();ferr.hidden=true;sending=false;send.removeAttribute('aria-disabled');done.hidden=true;note.hidden=false;f.querySelector('.fnav').hidden=false;
+    [].slice.call(f.querySelectorAll('.err')).forEach(function(e){e.classList.remove('on');e.textContent=''});
+    [].slice.call(f.querySelectorAll('[aria-invalid]')).forEach(function(x){x.removeAttribute('aria-invalid');if(x.classList)x.classList.remove('bad')});
+  }
+  document.getElementById('dnew').onclick=function(){again();addons.forEach(function(a){a.checked=false});quickView(true)};
+  /* an enquire button under the packages puts that package in the form, even after an enquiry was sent */
+  [].slice.call(document.querySelectorAll('[data-pkg]')).forEach(function(a){a.addEventListener('click',function(){
+    if(!done.hidden){again();quickView(false)}
+    f.pkg.value=a.getAttribute('data-pkg');
+    addons.forEach(function(x){f.querySelector('[name=extra][value="'+x.value+'"]').checked=x.checked});
+    choice();
+  })});
   quickView(false);
 })();
 /* phones show three reviews first; the button reveals the rest */
@@ -1082,16 +1214,33 @@ if('IntersectionObserver' in window){
   b.addEventListener('click',function(){var o=l.classList.toggle('all');b.setAttribute('aria-expanded',o);b.textContent=o?'Show fewer reviews':'Show all 6 reviews';
     if(o)[].slice.call(l.children).forEach(function(c){c.classList.add('in')});else l.scrollIntoView({block:'start'})});
 })();
-/* gallery filter by style */
+/* gallery: filter by event type, tap a photo to see it larger (without JS the link opens the photo) */
 (function(){
   var gal=document.querySelector('.gal'),btns=[].slice.call(document.querySelectorAll('.filters button'));
   if(!gal||!btns.length)return;
-  btns.forEach(function(b){b.addEventListener('click',function(){
-    var k=b.getAttribute('data-look');
-    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
-    [].slice.call(gal.children).forEach(function(p){p.classList.toggle('match',(p.getAttribute('data-looks')||'').split(' ').indexOf(k)>-1);p.classList.add('in')});
-    if(k)gal.setAttribute('data-look',k);else gal.removeAttribute('data-look');
-  })});
+  var tiles=[].slice.call(gal.children);
+  function show(k){
+    btns.forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-show')===k)});
+    var n=0;tiles.forEach(function(t){var m=!k||t.getAttribute('data-kind')===k;t.hidden=!m;t.classList.add('in');if(m)n+=t.classList.contains('keep')?2:1});
+    if(k){gal.setAttribute('data-show',k);gal.setAttribute('data-count',n)}else{gal.removeAttribute('data-show');gal.removeAttribute('data-count')}
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-show'))})});
+  document.querySelectorAll('a[data-show]').forEach(function(a){a.addEventListener('click',function(){show(a.getAttribute('data-show'))})});
+  var lb=document.getElementById('lb');if(!lb||!lb.showModal)return;
+  var img=lb.querySelector('img'),cap=lb.querySelector('figcaption'),set=[],at=0,x0=null;
+  function put(i){at=(i+set.length)%set.length;var t=set[at];img.src=t.getAttribute('href');img.alt=t.querySelector('img').alt;
+    cap.textContent=t.getAttribute('data-caption')+' ('+(at+1)+' of '+set.length+')'}
+  tiles.forEach(function(t){t.addEventListener('click',function(e){
+    if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();
+    set=tiles.filter(function(x){return !x.hidden});put(set.indexOf(t));lb.showModal();document.documentElement.classList.add('lb-open')})});
+  lb.querySelector('.lb-x').onclick=function(){lb.close()};
+  lb.querySelector('.lb-prev').onclick=function(){put(at-1)};
+  lb.querySelector('.lb-next').onclick=function(){put(at+1)};
+  lb.addEventListener('click',function(e){if(e.target===lb||e.target.tagName==='FIGURE')lb.close()});
+  lb.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')put(at-1);if(e.key==='ArrowRight')put(at+1)});
+  lb.addEventListener('touchstart',function(e){x0=e.touches.length===1?e.touches[0].clientX:null},{passive:true});
+  lb.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>50)put(at+(d<0?1:-1))});
+  lb.addEventListener('close',function(){document.documentElement.classList.remove('lb-open')});
 })();
 /* FAQ: smooth open/close (answers stay in the HTML; native <details> still works without JS or with reduced motion) */
 document.querySelectorAll('.faq details').forEach(function(d){
@@ -1134,7 +1283,7 @@ v.addEventListener('play',function(){want=true;sync()});v.addEventListener('paus
 if(want){if(document.readyState==='complete')play();else addEventListener('load',play)}
 if(b)b.addEventListener('click',function(){if(want){want=false;v.pause()}else{want=true;play()}sync()});
 sync();})();</script>
-<script>(function(){var f=document.getElementById('enq');if(!f)return;document.querySelectorAll('[data-pkg]').forEach(function(a){a.addEventListener('click',function(){try{f.pkg.value=a.getAttribute('data-pkg');var q=document.getElementById('qpkg');if(q){q.textContent='Package chosen: '+f.pkg.value;q.hidden=false}}catch(e){}})})})();</script>
+
 <div class="fab"><a class="call" href="tel:+447715389859" aria-label="Call Saino Events on 07715 389 859"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Call</span></a><a class="wa" href="https://wa.me/447715389859?text=Hi%20Saino%20Events%2C%20I%27d%20like%20to%20enquire%20about%20decorating%20my%20event." target="_blank" rel="noopener" aria-label="Message Saino Events on WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path transform="translate(7.1 7.1) scale(.42)" stroke-width="3.6" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>WhatsApp</span></a></div>
 <script>(function(){var f=document.querySelector('.fab'),c=document.getElementById('contact'),h=document.querySelector('.hero');if(!f||!c||!('IntersectionObserver' in window))return;if(h)new IntersectionObserver(function(e){f.classList.toggle('athero',e[0].isIntersecting)},{threshold:.35}).observe(h);new IntersectionObserver(function(e){f.classList.toggle('hide',e[0].isIntersecting)},{threshold:.12}).observe(c)})();</script>
 </body>
