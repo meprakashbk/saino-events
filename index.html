@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wedding &amp; Event Decoration in Aldershot, Hampshire | Saino Events</title>
 <script>document.documentElement.classList.add('js')</script>
-<noscript><style>.reveal{opacity:1!important;transform:none!important}#enq fieldset,#enq .fpick,#enq .fconsent,#enq .fnav,#enq .fbar,#enq .fnote{display:none!important}</style></noscript>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}#enq fieldset,#enq .fpick,#enq .fconsent,#enq #fmore,#enq .fnav,#enq .fbar,#enq .fnote{display:none!important}</style></noscript>
 <link rel="preload" as="image" href="assets/video/hero-portrait.webp" media="(max-width:700px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/video/hero.webp" media="(min-width:701px)" fetchpriority="high">
 <meta name="robots" content="noindex,nofollow">
@@ -164,7 +164,7 @@ details p{margin-top:.8rem;color:var(--muted)}
 .contact li b{min-width:90px;font-weight:500;text-transform:uppercase;color:var(--gold-text);padding-top:.3rem}
 form{background:#fff;padding:2.4rem;border:1px solid var(--line);display:grid;gap:1.1rem}
 form .row{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
-label{display:grid;gap:.35rem;font-size:var(--fs-label);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+label{display:grid;align-content:start;gap:.35rem;font-size:var(--fs-label);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
 input,select,textarea{font:inherit;font-size:1rem;letter-spacing:0;text-transform:none;padding:.8rem .9rem;border:1px solid var(--field-line);background:var(--ivory);color:var(--ink);border-radius:0;width:100%}
 input::placeholder,textarea::placeholder{color:var(--hint);opacity:1}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--green);outline-offset:0}
@@ -172,6 +172,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--green);outline-o
 [hidden]{display:none!important}
 /* enquiry wizard */
 .fbar{display:flex;gap:6px}
+.fintro{color:var(--muted);font-size:var(--fs-note)}
 .fbar span{flex:1;height:3px;background:var(--line);transition:background .4s}
 .fbar span.on{background:var(--gold)}
 .fnote{text-transform:uppercase;color:var(--gold-text);font-weight:500}
@@ -509,9 +510,7 @@ input,select,textarea{caret-color:var(--green)}
 .fpick.collapsed{padding-block:.5rem}
 .fpick.collapsed>:not(.fchoice){display:none}
 form:not(.quick) .fchoice{display:none}
-.fterms{font-size:1rem;font-weight:500;color:var(--ink)}
-.inl.optout{font-size:var(--fs-note);font-weight:400;color:var(--muted)}
-.inl.optout input{width:14px;height:14px;margin-top:.3rem}
+.fterms{font-size:var(--fs-note);font-weight:400;color:var(--muted)}
 .pinfo{margin-top:-.4rem;font-size:var(--fs-note);color:var(--muted)}
 .pinfo ul{list-style:none;padding:0;margin-top:.5rem;display:grid;grid-template-columns:1fr 1fr;gap:.35rem 1.1rem;color:var(--ink)}
 #enq .pinfo li{display:block;position:relative;margin:0;padding:0 0 0 1.4rem;border:0;line-height:1.5}
@@ -542,9 +541,10 @@ form.quick fieldset,form.quick .row{display:contents}
 form.quick legend,form.quick .more,form.quick .fbar,form.quick .fnote{display:none}
 form.quick .q1{order:1}form.quick .q2{order:2}form.quick .q3{order:3}form.quick .q4{order:4}form.quick .q5{order:5}form.quick .q6{order:6}
 form.quick .q7{order:7;grid-column:1/-1}
-form.quick .fpick{order:8}form.quick .fconsent{order:9}form.quick .fnav{order:10}form.quick .fdone{order:11}
+form.quick .q8{order:8;grid-column:1/-1}
+form.quick .fpick{order:9}form.quick #fmore{order:10;justify-self:start}form.quick .fconsent{order:11}form.quick .fnav{order:12}form.quick .fdone{order:13}
 form.quick .fnav{justify-content:space-between}
-.fconsent{display:grid;gap:.4rem}
+.fconsent{display:grid;gap:.5rem}form.quick .fconsent{margin-top:.3rem}
 @media(max-width:600px){form.quick{grid-template-columns:1fr}}
 .linkbtn{background:none;border:0;border-bottom:1px solid var(--gold);padding:0 0 .25rem;color:var(--green);font:500 var(--fs-action)/1.2 var(--sans);letter-spacing:var(--ls-action);text-transform:uppercase;cursor:pointer}
 .linkbtn:hover{color:var(--gold-text)}
@@ -595,6 +595,7 @@ form.quick .fnav{justify-content:space-between}
 .filters button:hover{border-color:var(--gold)}
 .filters button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:var(--ivory)}
 #enq{scroll-margin-top:96px}
+#enq input,#enq select,#enq textarea,#enq .chips,#enq legend{scroll-margin-block:110px}
 .faq details p{max-width:70ch}
 @media(max-width:900px){
   .hquote{display:inline-flex;align-items:center;min-height:44px;margin-left:auto;padding:0 .9rem;background:var(--gold);color:var(--green);font:500 var(--fs-action) var(--sans);letter-spacing:var(--ls-action);text-transform:uppercase}
@@ -788,7 +789,7 @@ details p a[href]{white-space:normal}
 }
 /* two links in one sentence: Terms takes taps upwards, Privacy Notice downwards, so they never overlap */
 @media(max-width:900px),(pointer:coarse){
-  .fterms{margin-bottom:1.1rem}
+  .fterms{margin-bottom:.9rem}
   .fterms a:first-of-type::after{top:auto;bottom:0;transform:none}
   .fterms a:last-of-type::after{top:0;transform:none}
 }
@@ -1018,19 +1019,24 @@ details p a[href]{white-space:normal}
         <div class="pinfo" id="pinfo" hidden></div>
         <div class="grp"><span class="gl">Extra services (optional)</span><div class="chips" role="group"><label class="chip"><input type="checkbox" name="extra" value="Catering"><span>Catering</span></label><label class="chip"><input type="checkbox" name="extra" value="LED screens"><span>LED screens</span></label><label class="chip"><input type="checkbox" name="extra" value="Sound"><span>Sound</span></label><label class="chip"><input type="checkbox" name="extra" value="Fireworks"><span>Fireworks</span></label></div></div>
       </div>
-      <div class="fbar" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
-      <p class="fnote" id="fnote" aria-live="polite">Step 1 of 4 · About you</p>
+      <div class="fbar" aria-hidden="true"><span class="on"></span><span></span><span></span></div>
+      <p class="fnote" id="fnote" aria-live="polite">Step 1 of 3 · About you and your day</p>
       <p class="qpkg" id="qpkg" hidden></p>
-      <fieldset data-step="1" data-title="About you"><legend>About you</legend>
-        <div class="row"><label class="q1">Your name *<input name="name" type="text" required autocomplete="name" maxlength="80"><em class="err" data-for="name"></em></label><label class="more">Partner or co-host (optional)<input name="partner" type="text" maxlength="80"><em class="err" data-for="partner"></em></label></div>
-        <div class="row"><label class="q3">Email *<input name="email" type="email" required autocomplete="email" maxlength="120" spellcheck="false" autocapitalize="off"><em class="err" data-for="email"></em></label><label class="q2">Phone or WhatsApp *<input name="phone" type="tel" required placeholder="+44 …" autocomplete="tel" maxlength="30"><em class="err" data-for="phone"></em></label></div>
-        <div class="grp more"><span class="gl">Best way to reach you</span><div class="chips" role="group"><label class="chip"><input type="radio" name="contact" value="Phone call"><span>Phone call</span></label><label class="chip"><input type="radio" name="contact" value="WhatsApp"><span>WhatsApp</span></label><label class="chip"><input type="radio" name="contact" value="Email"><span>Email</span></label></div><em class="err" data-for="contact"></em></div>
+      <fieldset data-step="1" data-title="Your details"><legend>Your details</legend>
+        <label class="q1">Your name *<input name="name" type="text" required autocomplete="name" maxlength="80"><em class="err" data-for="name"></em></label>
+        <label class="q2">Phone or WhatsApp *<input name="phone" type="tel" required placeholder="+44 …" autocomplete="tel" maxlength="30"><em class="err" data-for="phone"></em></label>
+        <label class="q3">Email *<input name="email" type="email" required autocomplete="email" maxlength="120" spellcheck="false" autocapitalize="off"><em class="err" data-for="email"></em></label>
+        <label class="q4">Event type *<select name="type" required><option value="">Select…</option><option>Wedding</option><option>Nepali wedding or ceremony</option><option>Birthday</option><option>Weaning ceremony</option><option>Anniversary</option><option>Baby shower</option><option>Festival or community event</option><option>Christmas party</option><option>Corporate event</option><option>Themed event</option><option>Something else</option></select><em class="err" data-for="type"></em></label>
+        <label class="q5">Event date *<input name="date" type="date" required><em class="err" data-for="date"></em></label>
+        <label class="inl q7"><input type="checkbox" name="flex"><span>My date is flexible</span></label>
+        <label class="q6">Venue or area<input name="venue" type="text" maxlength="120" placeholder="Or type 'not decided yet'"><em class="err" data-for="venue"></em></label>
+        <label class="q8">How did you hear about us? *<select name="heard" required><option value="">Select…</option><option>Instagram</option><option>Facebook</option><option>Google</option><option>Friend or family</option><option>Saw our work at an event</option><option>Other</option></select><em class="err" data-for="heard"></em></label>
       </fieldset>
-      <fieldset data-step="2" data-title="Your event" hidden><legend>Your event</legend>
-        <div class="row"><label class="q4">Event type *<select name="type" required><option value="">Select…</option><option>Wedding</option><option>Nepali wedding or ceremony</option><option>Birthday</option><option>Weaning ceremony</option><option>Anniversary</option><option>Baby shower</option><option>Festival or community event</option><option>Christmas party</option><option>Corporate event</option><option>Themed event</option><option>Something else</option></select><em class="err" data-for="type"></em></label><label class="q5">Event date *<input name="date" type="date" required><em class="err" data-for="date"></em></label></div>
-        <label class="inl q7"><input type="checkbox" name="flex"><span>My date is flexible, or still an estimate</span></label>
-        <div class="row"><label class="q6">Venue or area<input name="venue" type="text" maxlength="120" placeholder="Or type 'not decided yet'"><em class="err" data-for="venue"></em></label><label class="more">Guests (approx.)<select name="guests"><option value="">Select…</option><option>Under 30</option><option>30 to 60</option><option>61 to 100</option><option>101 to 200</option><option>201 to 350</option><option>More than 350</option><option>Not sure yet</option></select><em class="err" data-for="guests"></em></label></div>
-        <div class="grp more"><span class="gl">Is the venue booked?</span><div class="chips" role="group"><label class="chip"><input type="radio" name="booked" value="Yes"><span>Yes</span></label><label class="chip"><input type="radio" name="booked" value="Not yet"><span>Not yet</span></label><label class="chip"><input type="radio" name="booked" value="Need help finding one"><span>Need help finding one</span></label></div></div>
+      <fieldset data-step="2" data-title="About you and your day" hidden><legend>About you and your day</legend>
+        <p class="fintro">Everything on these pages is optional. The more you tell us, the better prepared we can be for our first meeting.</p>
+        <div class="row"><label>Partner or co-host (optional)<input name="partner" type="text" maxlength="80"><em class="err" data-for="partner"></em></label><label>Guests (approx.)<select name="guests"><option value="">Select…</option><option>Under 30</option><option>30 to 60</option><option>61 to 100</option><option>101 to 200</option><option>201 to 350</option><option>More than 350</option><option>Not sure yet</option></select><em class="err" data-for="guests"></em></label></div>
+        <div class="grp"><span class="gl">Best way to reach you</span><div class="chips" role="group"><label class="chip"><input type="radio" name="contact" value="Phone call"><span>Phone call</span></label><label class="chip"><input type="radio" name="contact" value="WhatsApp"><span>WhatsApp</span></label><label class="chip"><input type="radio" name="contact" value="Email"><span>Email</span></label></div><em class="err" data-for="contact"></em></div>
+        <div class="grp"><span class="gl">Is the venue booked?</span><div class="chips" role="group"><label class="chip"><input type="radio" name="booked" value="Yes"><span>Yes</span></label><label class="chip"><input type="radio" name="booked" value="Not yet"><span>Not yet</span></label><label class="chip"><input type="radio" name="booked" value="Need help finding one"><span>Need help finding one</span></label></div></div>
       </fieldset>
       <fieldset data-step="3" data-title="Your vision" hidden><legend>Your vision</legend>
         <div class="grp"><span class="gl">What would you like help with?</span><div class="chips" role="group"><label class="chip"><input type="checkbox" name="svc" value="Full-service decoration"><span>Full-service decoration</span></label><label class="chip"><input type="checkbox" name="svc" value="Floral arrangements"><span>Floral arrangements</span></label><label class="chip"><input type="checkbox" name="svc" value="Table setups"><span>Table setups</span></label><label class="chip"><input type="checkbox" name="svc" value="Chair covers"><span>Chair covers</span></label><label class="chip"><input type="checkbox" name="svc" value="Lighting &amp; drapery"><span>Lighting &amp; drapery</span></label><label class="chip"><input type="checkbox" name="svc" value="Props &amp; custom backdrops"><span>Props &amp; custom backdrops</span></label><label class="chip"><input type="checkbox" name="svc" value="Event planning (all-in-one)"><span>Event planning (all-in-one)</span></label><label class="chip"><input type="checkbox" name="svc" value="Not sure yet"><span>Not sure yet</span></label></div></div>
@@ -1042,16 +1048,15 @@ details p a[href]{white-space:normal}
       <fieldset data-step="4" data-title="Let's meet" hidden><legend>Let's meet</legend>
         <div class="grp"><span class="gl">How would you like to meet?</span><div class="chips" role="group"><label class="chip"><input type="radio" name="meet" value="Phone call"><span>Phone call</span></label><label class="chip"><input type="radio" name="meet" value="Video call"><span>Video call</span></label><label class="chip"><input type="radio" name="meet" value="In person"><span>In person</span></label></div><em class="err" data-for="meet"></em></div>
         <div class="row"><label>Preferred day<input name="mdate" type="date"><em class="err" data-for="mdate"></em></label><label>Best time<select name="mtime"><option value="">Select…</option><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Weekend</option></select><em class="err" data-for="mtime"></em></label></div>
-        <label>How did you hear about us?<select name="heard"><option value="">Select…</option><option>Instagram</option><option>Facebook</option><option>Google</option><option>Friend or family</option><option>Saw our work at an event</option><option>Other</option></select><em class="err" data-for="heard"></em></label>
       </fieldset>
       <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
       <p class="ferr" id="ferr" role="alert" hidden>Sorry, your enquiry did not send. Please try again, or call us on <a href="tel:+447715389859">07715 389 859</a>.</p>
-      <div class="fconsent" id="fconsent">
-        <p class="fterms">Stay in the loop for future offers. <br>By sending, you agree to our <a href="terms.html" target="_blank" rel="noopener">Terms</a> and have read our <a href="terms.html#privacy" target="_blank" rel="noopener">Privacy Notice</a>.</p>
-        <label class="inl optout"><input type="checkbox" name="nomarketing"><span>Don't send me Saino Events offers by email or WhatsApp.</span></label>
-      </div>
       <noscript><p>This form needs JavaScript. Please call or WhatsApp us on 07715 389 859, or email sainoevents@gmail.com.</p></noscript>
-      <div class="fnav"><button class="btn" type="button" id="fback" hidden>Back</button><button class="linkbtn" type="button" id="fmore">Add more details (optional)</button><button class="btn solid" type="button" id="fnext" hidden>Next</button><button class="btn solid" type="submit" id="fsend">Send enquiry</button></div>
+      <button class="linkbtn" type="button" id="fmore">Add more details (optional)</button>
+      <div class="fconsent" id="fconsent">
+        <p class="fterms">By sending, you agree to our <a href="terms.html" target="_blank" rel="noopener">Terms</a> and have read our <a href="terms.html#privacy" target="_blank" rel="noopener">Privacy Notice</a>. We may email or WhatsApp you offers; you can opt out at any time.</p>
+      </div>
+      <div class="fnav"><button class="btn" type="button" id="fback" hidden>Back</button><button class="btn solid" type="button" id="fnext" hidden>Next</button><button class="btn solid" type="submit" id="fsend">Send enquiry</button></div>
       <div class="fdone" id="fdone" hidden role="status"><h3>Thank you, <span id="dname"></span>.</h3><p>We have your enquiry and will be in touch to talk about your event.</p><p id="dsum"></p><p>Need us sooner? Call or send us a WhatsApp message.</p><div class="fnav"><a class="btn" href="tel:+447715389859">Call us</a><a class="btn" href="https://wa.me/447715389859" target="_blank" rel="noopener">WhatsApp</a></div><div class="fnav"><button class="linkbtn" type="button" id="dnew">Send another enquiry</button></div><p class="demo" id="dpreview" hidden>Preview copy: enquiries are not being received yet.</p></div>
     </form>
   </div>
@@ -1149,7 +1154,10 @@ if('IntersectionObserver' in window){
     summary.textContent='Your choice: '+parts.join('. ');
     /* quick form: one line until the visitor asks to change it */
     pick.classList.toggle('collapsed',mode==='quick'&&!opened);
-    line.textContent=parts.length?parts.join('. '):'Package and extras (optional)';
+    var lp=[];if(name)lp.push('Package: '+name+(k?' (from '+k.from+')':''));if(extras)lp.push('Extras: '+extras);
+    line.textContent=lp.join('. ');
+    /* quick form: nothing to show until a package or extra is chosen; "Add more details" holds the choices */
+    if(mode==='quick')pick.hidden=!done.hidden||(!parts.length&&!opened);
     change.textContent=opened?'Done':parts.length?'Change':'Add';change.setAttribute('aria-expanded',opened);
     summary.hidden=mode==='quick'||i===2||!parts.length||!done.hidden;
   }
@@ -1164,7 +1172,7 @@ if('IntersectionObserver' in window){
   f.addEventListener('input',unflag);f.addEventListener('change',unflag);
   function err(n,m){var e=f.querySelector('.err[data-for="'+n+'"]');if(e){e.textContent=m||'';e.classList.toggle('on',!!m)}var t=target(n);if(t){if(m)t.setAttribute('aria-invalid','true');else t.removeAttribute('aria-invalid');if(t.classList)t.classList.toggle('bad',!!m)}}
   function chk(n){return !!f.querySelector('input[name="'+n+'"]:checked')}
-  /* k = step index; only name, email, phone, event type and date are required */
+  /* k = step index; name, email, phone, event type, date and how they heard about us are required */
   function valid(k){
     var ok=true,first=null;function bad(n,m){err(n,m);ok=false;if(!first)first=target(n)}
     if(k===0){
@@ -1174,11 +1182,12 @@ if('IntersectionObserver' in window){
       if(!/^[+()\d\s.-]+$/.test(f.phone.value.trim())||f.phone.value.replace(/\D/g,'').length<7)bad('phone','Please enter a phone or WhatsApp number.');
     }
     if(k===1){
-      ['type','date'].forEach(function(n){err(n,'')});
+      ['type','date','heard'].forEach(function(n){err(n,'')});
       if(!f.type.value)bad('type','Please choose an event type.');
       if(!f.date.value&&!f.flex.checked)bad('date','Please pick a date, or tick "my date is flexible".');
       else if(f.date.value&&(f.date.value.length>10||f.date.value>far))bad('date','Please check the year of your event.');
       else if(f.date.value&&f.date.value<today)bad('date','That date has passed. Please choose a date from today onwards.');
+      if(!f.heard.value)bad('heard','Please tell us how you heard about us.');
     }
     if(k===3){
       err('mdate','');
@@ -1189,27 +1198,35 @@ if('IntersectionObserver' in window){
   }
   /* quick form: later step checked first so focus lands on the earliest field with a problem */
   function validQuick(){var ok1=valid(1),ok0=valid(0);return ok0&&ok1}
+  /* steps are different lengths: after each change, bring the top of the form back under the header, so the visitor never lands halfway down a short step or is left below a long one */
+  function bring(){
+    var r=f.getBoundingClientRect();
+    if(r.top<80||r.bottom>window.innerHeight)f.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+  }
   function quickView(focus){
     mode='quick';i=0;f.classList.add('quick');
-    ferr.parentNode.insertBefore(pick,ferr);pick.hidden=false;
-    steps.forEach(function(s,k){s.hidden=k>1});
+    ferr.parentNode.insertBefore(pick,ferr);
+    steps.forEach(function(s,k){s.hidden=k>0});
     back.hidden=true;next.hidden=true;send.hidden=false;more.hidden=false;consentBox.hidden=false;fq.hidden=false;
-    choice();if(focus)f.name.focus();
+    choice();if(focus){f.name.focus({preventScroll:true});bring()}
   }
   function show(n,focus){
     mode='full';f.classList.remove('quick');fq.hidden=true;more.hidden=true;
     i=n;steps.forEach(function(s,k){s.hidden=k!==n});
     steps[2].insertBefore(pick,steps[2].querySelector('legend').nextSibling);pick.hidden=false;choice();
-    bars.forEach(function(b,k){b.classList.toggle('on',k<=n)});
-    note.textContent='Step '+(n+1)+' of 4 · '+steps[n].dataset.title;
-    back.hidden=false;back.textContent=n===0?'Quick form':'Back';next.hidden=n===3;send.hidden=n!==3;consentBox.hidden=n!==3;
+    bars.forEach(function(b,k){b.classList.toggle('on',k<n)});
+    note.textContent='Step '+n+' of 3 · '+steps[n].dataset.title;
+    back.hidden=false;back.textContent='Back';next.hidden=n===3;send.hidden=n!==3;consentBox.hidden=n!==3;
     /* move focus to the new step's heading so keyboard and screen-reader users land in the right place */
-    if(focus){var lg=steps[n].querySelector('legend');if(lg){lg.setAttribute('tabindex','-1');lg.focus()}}
+    if(focus){var lg=steps[n].querySelector('legend');if(lg){lg.setAttribute('tabindex','-1');lg.focus({preventScroll:true})}bring()}
   }
-  next.onclick=function(){if(valid(i))show(i+1,true)};
-  back.onclick=function(){if(i===0)quickView(true);else show(i-1,true)};
-  more.onclick=function(){show(0,true)};
-  f.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.tagName==='INPUT'&&e.target.type!=='checkbox'&&e.target.type!=='radio'){e.preventDefault();if(mode==='quick'||i===3){if(f.requestSubmit)f.requestSubmit();else send.click()}else next.click()}});
+  next.onclick=function(){if(i===1||valid(i))show(i+1,true)};
+  back.onclick=function(){if(i<=1)quickView(true);else show(i-1,true)};
+  /* "Add more details" carries on from the short form: what is already answered is not asked again, so the short form must be complete first */
+  more.onclick=function(){if(validQuick())show(1,true)};
+  var dateEnter=false;
+  f.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.type==='date'){dateEnter=true;setTimeout(function(){dateEnter=false},300)}
+    if(e.key==='Enter'&&e.target.tagName==='INPUT'&&e.target.type!=='checkbox'&&e.target.type!=='radio'&&e.target.type!=='date'){e.preventDefault();if(mode==='quick'||i===3){if(f.requestSubmit)f.requestSubmit();else send.click()}else next.click()}});
   function vals(n){return [].slice.call(f.querySelectorAll('input[name="'+n+'"]:checked')).map(function(x){return x.value}).join(', ')}
   /* ===== LAUNCH: set this to the CRM address that stores the enquiry and sends the emails. =====
      While it is empty nothing is sent and the thank-you screen says it is a preview copy. */
@@ -1222,7 +1239,7 @@ if('IntersectionObserver' in window){
     d.flexibleDate=f.flex.checked;d.replyBy=vals('contact');d.venueBooked=vals('booked');d.services=vals('svc');d.meeting=vals('meet');
     d.pkgFrom=plans[f.pkg.value]?plans[f.pkg.value].from:'';d.extras=vals('extra');
     d.termsText=f.querySelector('.fterms').textContent.trim();
-    d.marketingOptOut=f.nomarketing.checked;d.marketingText=f.nomarketing.parentNode.textContent.trim();d.termsVersion=TERMS_VERSION;
+    d.termsVersion=TERMS_VERSION;
     return d;
   }
   /* what was typed stays in this tab only, so a reload does not lose it */
@@ -1239,7 +1256,7 @@ if('IntersectionObserver' in window){
     [].slice.call(f.elements).forEach(function(e){if(!e.name||e.name==='website')return;var w=d.v[e.name];
       if(e.type==='checkbox'||e.type==='radio')e.checked=!!w&&w.indexOf(e.value)>-1;else if(w)e.value=w});
     addons.forEach(function(a){a.checked=f.querySelector('[name=extra][value="'+a.value+'"]').checked});
-    if(d.step>-1)show(d.step,false);else choice();
+    if(d.step>0)show(d.step,false);else choice();
   }
   f.addEventListener('input',keep);f.addEventListener('change',keep);addEventListener('pagehide',keep);
   function recap(){
@@ -1253,10 +1270,11 @@ if('IntersectionObserver' in window){
     document.getElementById('dname').textContent=f.name.value.trim().split(' ')[0];
     document.getElementById('dpreview').hidden=!!ENQUIRY_ENDPOINT;
     steps.forEach(function(s){s.hidden=true});back.hidden=next.hidden=send.hidden=more.hidden=true;f.querySelector('.fnav').hidden=true;note.hidden=true;consentBox.hidden=true;fq.hidden=true;pick.hidden=true;summary.hidden=true;
-    bars.forEach(function(b){b.classList.add('on')});done.hidden=false;done.querySelector('h3').setAttribute('tabindex','-1');done.querySelector('h3').focus();
+    bars.forEach(function(b){b.classList.add('on')});done.hidden=false;done.querySelector('h3').setAttribute('tabindex','-1');done.querySelector('h3').focus({preventScroll:true});bring();
   }
   function failed(){sending=false;send.removeAttribute('aria-disabled');send.textContent=sendLabel;ferr.hidden=false}
   f.addEventListener('submit',function(e){
+    if(dateEnter){e.preventDefault();return}
     e.preventDefault();if(sending)return;if(mode==='quick'?!validQuick():!valid(3))return;
     sending=true;send.setAttribute('aria-disabled','true');ferr.hidden=true;
     if(!ENQUIRY_ENDPOINT||f.website.value){showDone();return}
