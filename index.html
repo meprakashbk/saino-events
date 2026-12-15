@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,10 +22,10 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Saino Events", "alternateName": "SAINO Wedding & Event Planner", "description": "Bespoke wedding and event decoration and planning business in Aldershot, Hampshire, serving clients across the UK.", "url": "https://sainoevents.co.uk/", "telephone": "+447715389859", "email": "sainoevents@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Aldershot", "addressRegion": "Hampshire", "addressCountry": "GB"}, "areaServed": "United Kingdom", "sameAs": ["https://www.facebook.com/profile.php?id=100089305625331", "https://www.instagram.com/sainoevents/", "https://www.tiktok.com/@sainoevents"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness",
+  "@id": "https://sainoevents.co.uk/#business", "name": "Saino Events", "alternateName": "SAINO Wedding & Event Planner", "description": "Bespoke wedding and event decoration and planning business in Aldershot, Hampshire, serving clients across the UK.", "url": "https://sainoevents.co.uk/", "telephone": "+447715389859", "email": "sainoevents@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Aldershot", "addressRegion": "Hampshire", "addressCountry": "GB"}, "areaServed": "United Kingdom", "sameAs": ["https://www.facebook.com/profile.php?id=100089305625331", "https://www.instagram.com/sainoevents/", "https://www.tiktok.com/@sainoevents"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where do you work?", "acceptedAnswer": {"@type": "Answer", "text": "We are based in Aldershot, Hampshire, and serve clients across the UK."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Our packages show starting prices. Your quotation depends on your venue, date, number of tables and the details you choose."}}, {"@type": "Question", "name": "How do I get in touch?", "acceptedAnswer": {"@type": "Answer", "text": "Call 07715 389 859 or email sainoevents@gmail.com. Our working hours are 8.00am to 5.00pm."}}]}</script>
 <meta name="description" content="Saino Events is a bespoke wedding and event decoration and planning business in Aldershot, Hampshire, serving clients across the UK. Get a quotation.">
-<!-- Fonts are self-hosted (no request to Google, Latin subset, only the styles used). Both are SIL Open Font Licence. -->
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/jost-latin.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/cormorant-garamond-latin.woff2" crossorigin>
 <style>
@@ -793,7 +793,42 @@ details p a[href]{white-space:normal}
   .fterms a:first-of-type::after{top:auto;bottom:0;transform:none}
   .fterms a:last-of-type::after{top:0;transform:none}
 }
+/* services, new layout (preview): photo cards in the home page card style (arched frames, centred text, cream ground) */
+.svc{background:var(--cream-soft)}
+.svc .sv-grid{margin-top:3.2rem}
+.sv-group{font-family:var(--sans);font-size:var(--fs-label);letter-spacing:var(--ls-label);text-transform:uppercase;color:var(--gold-text);font-weight:500;margin:3.5rem 0 1.4rem}
+.sv-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.4rem 1.8rem;list-style:none;text-align:center}
+.sv-ph{aspect-ratio:4/5;overflow:hidden;border-radius:var(--arch) var(--arch) 4px 4px;background:var(--sand)}
+.sv-ph img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.sv-grid li:hover .sv-ph img,.sv-grid li:focus-within .sv-ph img{transform:scale(1.04)}
+.sv-grid h3{font-size:1.7rem;margin-top:1.3rem;line-height:1.15}
+.sv-grid h3 span{position:relative;display:inline}
+.sv-grid h3 span{background:linear-gradient(var(--gold),var(--gold)) no-repeat 50% 100%/0 1px;padding-bottom:3px;transition:background-size .45s cubic-bezier(.2,.7,.2,1),color .3s}
+.sv-grid li:hover h3 span,.sv-grid h3 a:focus-visible span{background-size:100% 1px}
+.sv-card{display:block;color:inherit}
+.sv-grid li:hover h3 span,.sv-card:focus-visible h3 span{background-size:100% 1px}
+.sv-card:hover h3{color:var(--gold-text)}
+.sv-card:focus-visible{outline:2px solid var(--green);outline-offset:6px}
+.sv-grid p{color:var(--muted);font-size:1rem;margin-top:.5rem}
+.sv-grid h3,.sv-grid p{overflow-wrap:break-word;hyphens:auto}
+.sv-small .sv-ph{aspect-ratio:1/1}
+.sv-small h3{font-size:1.35rem;margin-top:1rem}
+.sv-grid .reveal:nth-child(4n+2){transition-delay:.12s}.sv-grid .reveal:nth-child(4n+3){transition-delay:.24s}.sv-grid .reveal:nth-child(4n+4){transition-delay:.36s}
+.sv-also{margin-top:3rem;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.6rem 1.6rem}
+.sv-also .more{text-transform:uppercase;color:var(--green);border-bottom:1px solid var(--gold);padding-bottom:2px;font:500 var(--fs-action) var(--sans);letter-spacing:var(--ls-action)}
+.sv-also .more:hover{color:var(--gold-text)}
+@media(max-width:900px){.sv-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1rem}.sv-grid h3{font-size:1.35rem}.sv-small h3{font-size:1.15rem}.sv-grid .reveal{transition-delay:0s!important}}
+@media(min-width:601px) and (max-width:900px){.sv-small{grid-template-columns:repeat(4,minmax(0,1fr))}.sv-small h3{font-size:1.05rem}}
+@media(max-width:900px),(pointer:coarse){.sv-also .more,.sv-grid h3 a{position:relative}.sv-also .more::after,.sv-grid h3 a::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:44px;transform:translateY(-50%)}}
+@media(prefers-reduced-motion:reduce){.sv-grid li:hover .sv-ph img,.sv-grid li:focus-within .sv-ph img{transform:none}.sv-grid h3 span{transition:none}}
+/* section labels: a small gold label above every section heading */
+p.eyebrow{margin-bottom:1rem}
+p.eyebrow+h2{margin-top:0}
+#services .eyebrow{text-align:left}
+@media(min-width:901px){#faq .wrap{row-gap:0;grid-template-rows:auto 1fr}#faq .eyebrow{grid-column:1;grid-row:1;text-align:left}#faq h2{grid-column:1;grid-row:2}#faq .faq{grid-column:2;grid-row:1 / span 2}}
 </style>
+<link rel="stylesheet" href="assets/css/nav.css?v=20261214x">
+<script src="assets/js/nav.js?v=20261214x" defer></script>
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
@@ -804,12 +839,13 @@ details p a[href]{white-space:normal}
     <a href="#top" class="logo" aria-label="Saino Wedding &amp; Event Planner, home"><img src="assets/img/logo-gold.svg" alt="Saino Wedding &amp; Event Planner" width="318" height="182"></a>
     <nav id="nav" aria-label="Main">
       <ul>
+        <li><a href="#top">Home</a></li>
+        <li><a href="weddings.html">Weddings</a></li>
+        <li class="has-sub"><a href="services.html">Services</a><button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-services" aria-label="Show the services menu"></button><ul class="sub" id="sub-services"><li><a href="festivals.html">Festivals &amp; themes</a></li><li><a href="corporate.html">Corporate &amp; community</a></li></ul></li>
         <li><a href="#gallery">Gallery</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#reviews">Reviews</a></li>
         <li><a href="#packages">Packages</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li class="nav-m"><a href="#contact">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
     <a href="#enq" class="btn solid hide-m">Get a quotation</a>
@@ -820,7 +856,6 @@ details p a[href]{white-space:normal}
 </header>
 
 <main id="top">
-<!-- HERO -->
 <section class="hero" style="padding:5rem 0">
   <div class="ph"><picture><source media="(max-width:700px)" srcset="assets/video/hero-portrait.webp" width="648" height="1080"><img class="heroposter" src="assets/video/hero.webp" alt="" width="1920" height="1080" fetchpriority="high" decoding="async"></picture><video id="herovid" muted loop playsinline preload="none" aria-label="A Nepali wedding: a white flower aisle leading to a red mandap, and the couple beneath it" width="1920" height="1080" data-src="assets/video/hero.mp4" data-src-portrait="assets/video/hero-portrait.mp4" data-av1="assets/video/hero-av1.mp4" data-av1-portrait="assets/video/hero-portrait-av1.mp4"></video></div>
   <button class="vidctl" id="vidctl" type="button" aria-label="Pause background video"><svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" fill="currentColor"/><rect x="9.5" y="2" width="3.5" height="12" fill="currentColor"/></svg><svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg></button>
@@ -831,13 +866,13 @@ details p a[href]{white-space:normal}
       <a href="#enq" class="btn solid light">Get a quotation</a>
       <a href="#gallery" class="txtlink">See our work &rarr;</a>
     </div>
-    <p class="heroproof"><span aria-hidden="true">★★★★★</span> 5.0 from 15 Google reviews <b>· 10 years of events</b></p>
+    <p class="heroproof"><span aria-hidden="true">★★★★★</span> 5.0 on Google <b>· 10 years of events</b></p>
   </div>
 </section>
 
-<!-- GALLERY -->
 <section class="gallery" id="gallery">
   <div class="wrap center">
+    <p class="eyebrow reveal">Gallery</p>
     <h2 class="reveal">Real celebrations we've styled</h2>
     <div class="filters" role="group" aria-label="Show photos by event"><button type="button" aria-pressed="true" data-show="">All</button><button type="button" aria-pressed="false" data-show="wedding">Weddings</button><button type="button" aria-pressed="false" data-show="nepali">Nepali ceremonies</button><button type="button" aria-pressed="false" data-show="party">Parties</button></div>
     <div class="gal">
@@ -855,9 +890,9 @@ details p a[href]{white-space:normal}
   </div>
 </section>
 
-<!-- MOMENTS (video) -->
 <section id="moments" class="moments">
   <div class="wrap center">
+    <p class="eyebrow reveal">Videos</p>
     <h2 class="reveal">Step inside our set-ups</h2>
     <div class="reels">
       <figure class="reel reveal"><video muted loop playsinline preload="none" data-poster="assets/video/reel-aisle.webp" width="720" height="1280" aria-label="White aisle runner between flower urns in a draped marquee"><source src="assets/video/reel-aisle-av1.mp4" type='video/mp4; codecs="av01.0.05M.08"'><source src="assets/video/reel-aisle.mp4" type="video/mp4"></video><figcaption>The grand aisle</figcaption></figure>
@@ -868,9 +903,9 @@ details p a[href]{white-space:normal}
   </div>
 </section>
 
-<!-- SERVICES -->
 <section id="services">
   <div class="wrap center">
+    <p class="eyebrow reveal">What we do</p>
     <h2 class="reveal">Weddings, weaning ceremonies, birthdays and company events</h2>
     <p class="lead reveal" style="margin-top:1rem">Flowers, stages, tables, lighting and drapery.</p>
     <div class="cards">
@@ -903,9 +938,24 @@ details p a[href]{white-space:normal}
   </div>
 </section>
 
-<!-- REVIEWS (sample) -->
+<section id="our-services" class="svc">
+  <div class="wrap center">
+    <p class="eyebrow reveal">Our services</p>
+    <h2 class="reveal">Every kind of celebration, styled</h2>
+    <p class="lead reveal" style="margin-top:1rem">Choose the occasion, then the finishing touches.</p>
+    <ul class="sv-grid">
+      <li class="reveal"><a class="sv-card" href="weddings.html"><div class="sv-ph"><img src="assets/img/w-white-stage-900.webp" srcset="assets/img/w-white-stage-480.webp 480w, assets/img/w-white-stage-900.webp 900w" sizes="(max-width:900px) 46vw, 280px" alt="Wedding stage with a cream sofa and two chairs under a white flower arch, with a white canopy of drapes above" width="900" height="1200" loading="lazy" decoding="async"></div><h3><span>Weddings</span></h3><p>Stages, arches and flowers for every tradition.</p></a></li>
+      <li class="reveal"><a class="sv-card" href="services.html#celebrations"><div class="sv-ph"><img src="assets/img/s-floral-arch-900.webp" srcset="assets/img/s-floral-arch-480.webp 480w, assets/img/s-floral-arch-900.webp 900w" sizes="(max-width:900px) 46vw, 280px" alt="Cream sofa framed by an arch of pink, peach and yellow flowers" width="900" height="1072" loading="lazy" decoding="async"></div><h3><span>Celebrations</span></h3><p>Birthdays, weaning ceremonies, anniversaries, baby showers, Christmas and summer parties.</p></a></li>
+      <li class="reveal"><a class="sv-card" href="services.html#corporate"><div class="sv-ph"><img src="assets/img/s-gold-tables-900.webp" srcset="assets/img/s-gold-tables-480.webp 480w, assets/img/s-gold-tables-900.webp 900w" sizes="(max-width:900px) 46vw, 280px" alt="Round tables with white covers, gold sashes and flower centrepieces" width="900" height="864" loading="lazy" decoding="async"></div><h3><span>Corporate and themed</span></h3><p>Company dinners, launches and themed nights.</p></a></li>
+      <li class="reveal"><a class="sv-card" href="services.html#styling"><div class="sv-ph"><img src="assets/img/s-ceiling-900.webp" srcset="assets/img/s-ceiling-480.webp 480w, assets/img/s-ceiling-900.webp 900w" sizes="(max-width:900px) 46vw, 280px" alt="White ceiling drapes and lights over a hall laid with round tables" width="900" height="922" loading="lazy" decoding="async"></div><h3><span>Styling and effects</span></h3><p>Stages, flower walls, drapes, lighting, LED screens, sound and dry ice.</p></a></li>
+    </ul>
+    <p class="sv-also reveal"><a class="btn solid" href="services.html">See all our services</a></p>
+  </div>
+</section>
+
 <section id="reviews">
   <div class="wrap center">
+    <p class="eyebrow reveal">Reviews</p>
     <h2 class="reveal">What couples and families wrote on Google</h2>
     <div class="rate reveal"><span aria-hidden="true">★★★★★</span><small>5.0 from 15 reviews on Google</small></div>
     <div class="reviews" id="reviewlist" style="text-align:left">
@@ -923,6 +973,7 @@ details p a[href]{white-space:normal}
 
 <section id="packages">
   <div class="wrap center">
+    <p class="eyebrow reveal">Packages</p>
     <h2 class="reveal">Start with a package, make it yours</h2>
     <p class="lead reveal" style="margin-top:1rem">Start with one focal point, dress the whole reception, or have us style the ceremony too.</p>
     <div class="plans">
@@ -964,9 +1015,9 @@ details p a[href]{white-space:normal}
   </div>
 </section>
 
-<!-- PROCESS -->
 <section id="process">
   <div class="wrap">
+    <p class="eyebrow reveal">How it works</p>
     <h2 class="reveal">From first chat to your big day</h2>
     <p class="lead reveal">No two families celebrate the same way, so we start by listening.</p>
     <div class="story">
@@ -984,9 +1035,9 @@ details p a[href]{white-space:normal}
   </div>
 </section>
 
-<!-- FAQ -->
 <section id="faq">
   <div class="wrap center">
+    <p class="eyebrow reveal">Questions</p>
     <h2 class="reveal">Questions people ask us</h2>
     <div class="faq" style="text-align:left">
       <details><summary>Where do you work?</summary><p>We are based in Aldershot, Hampshire, and serve clients across the UK.</p></details>
@@ -996,10 +1047,10 @@ details p a[href]{white-space:normal}
   </div>
 </section>
 
-<!-- CONTACT -->
 <section class="contact" id="contact">
   <div class="wrap grid">
     <div class="reveal">
+      <p class="eyebrow">Contact</p>
       <h2>Tell us the date and the venue</h2>
       <p class="lead" style="margin-top:1rem">Send us the basics and we will be in touch.</p>
       <div class="reach"><a class="btn solid" href="tel:+447715389859"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Call us</span></a><a class="btn wa" href="https://wa.me/447715389859?text=Hi%20Saino%20Events%2C%20I%27d%20like%20to%20enquire%20about%20decorating%20my%20event." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path transform="translate(7.1 7.1) scale(.42)" stroke-width="3.6" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>WhatsApp</span></a></div>
@@ -1067,8 +1118,8 @@ details p a[href]{white-space:normal}
   <div class="wrap">
     <div class="cols">
       <div><a href="#top" class="logo" aria-label="Saino Wedding &amp; Event Planner, home"><img src="assets/img/logo-gold.svg" alt="Saino Wedding &amp; Event Planner" width="318" height="182" loading="lazy" style="height:110px"></a><p style="margin-top:1rem;max-width:34ch">Bespoke wedding &amp; event decoration and planning. Aldershot, Hampshire, serving the UK.</p></div>
-      <div><h4>Services</h4><ul><li><a href="#services">Weddings</a></li><li><a href="#services">Birthdays &amp; Celebrations</a></li><li><a href="#services">Corporate &amp; Themed</a></li></ul></div>
-      <div><h4>Company</h4><ul><li><a href="#process">How it works</a></li><li><a href="#gallery">Gallery</a></li>
+      <div><h4>Services</h4><ul><li><a href="weddings.html">Weddings</a></li><li><a href="services.html#celebrations">Birthdays &amp; Celebrations</a></li><li><a href="services.html#corporate">Corporate &amp; Themed</a></li><li><a href="services.html">All services</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="about.html">About us</a></li><li><a href="contact.html">Contact</a></li><li><a href="areas.html">Where we&rsquo;ve worked</a></li><li><a href="#process">How it works</a></li><li><a href="#gallery">Gallery</a></li>
         <li><a href="#moments">Videos</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#packages">Packages</a></li><li><a href="#faq">FAQ</a></li></ul></div>
       <div><h4>Contact</h4><ul><li><a href="tel:+447715389859">07715 389 859</a></li><li><a href="https://wa.me/447715389859?text=Hi%20Saino%20Events%2C%20I%27d%20like%20to%20enquire%20about%20decorating%20my%20event." target="_blank" rel="noopener">WhatsApp us</a></li><li><a href="mailto:sainoevents@gmail.com">sainoevents<wbr>@gmail.com</a></li><li>Aldershot, Hampshire</li></ul></div>
     </div>
@@ -1231,7 +1282,7 @@ if('IntersectionObserver' in window){
   /* ===== LAUNCH: set this to the CRM address that stores the enquiry and sends the emails. =====
      While it is empty nothing is sent and the thank-you screen says it is a preview copy. */
   var ENQUIRY_ENDPOINT='';
-  var TERMS_VERSION='draft-2026-12-09-d';/* change whenever terms.html changes */
+  var TERMS_VERSION='draft-2026-12-14-a';/* change whenever terms.html changes */
   var ferr=document.getElementById('ferr'),sendLabel=send.textContent;
   function payload(){
     var d={form:mode,sentAt:new Date().toISOString(),page:location.href.split('#')[0]};

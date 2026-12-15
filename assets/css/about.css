@@ -1,0 +1,105 @@
+/* About page (12 Dec 2026). Shares inner.css and festivals.css; the reviews block is the same as on the Weddings page. */
+.pg-about .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.pg-about .sample{font-style:italic;color:var(--muted);font-size:var(--fs-note);margin-top:-.4rem}
+
+/* numbers strip */
+.astats{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(1rem,2vw,1.5rem);margin-top:1.8rem}
+.astats li{background:#fff;border:1px solid var(--sand);border-radius:6px;padding:1.3rem 1.3rem 1.4rem;text-align:center}
+.astats b{display:block;font:500 2.4rem/1 var(--serif);color:var(--green)}
+.astats span{display:block;margin-top:.5rem;font-size:var(--fs-note);color:var(--muted);line-height:1.5}
+
+/* founders */
+.afounders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,2vw,1.6rem);margin-top:1.8rem;max-width:52rem}
+.afounder{display:flex;gap:1.2rem;align-items:flex-start;background:#fff;border:1px solid var(--sand);border-radius:6px;padding:1.4rem}
+.afounder .mono{flex:none;width:72px;height:72px;border-radius:50%;background:var(--green);color:var(--gold-light);display:grid;place-items:center;font:400 2rem/1 var(--serif)}
+.afounder h3{font-size:1.55rem;font-weight:500;line-height:1.15;color:var(--green);margin-bottom:.2rem}
+.afounder .role{font-size:var(--fs-label);letter-spacing:var(--ls-label);text-transform:uppercase;color:var(--gold-text);margin-bottom:.6rem}
+.afounder p:not(.role){color:var(--ink);line-height:1.65;font-size:1rem}
+.afounder .todo{margin-top:.6rem;font-style:italic;color:var(--muted);font-size:var(--fs-note)}
+.afnote{margin-top:1.2rem;max-width:36rem;color:var(--ink);line-height:1.7}
+
+/* a look at our work */
+.astrip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem;margin-top:1.8rem}
+.astrip a{display:block;border-radius:6px;overflow:hidden;aspect-ratio:3/4;background:var(--cream)}
+.astrip img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.astrip a:hover img{transform:scale(1.04)}
+.astrip-more{margin-top:1.4rem}
+
+/* where we work */
+.awhere{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:start}
+.awhere p:not(.eyebrow){max-width:33rem;color:var(--ink);line-height:1.75}
+.ahours{list-style:none;background:#fff;border:1px solid var(--sand);border-radius:6px;padding:1.3rem 1.5rem}
+.ahours li{padding:.55rem 0;border-bottom:1px solid var(--sand);display:flex;justify-content:space-between;gap:1rem;font-size:1rem}
+.ahours li:last-child{border-bottom:0}
+.ahours span{color:var(--muted)}
+.ahours a{color:var(--green)}
+
+/* comfortable line length */
+.pg-about .sechead .sub,.pg-about .fintro p:not(.eyebrow),.pg-about .fplan p,.pg-about .fcard p:not(.fc-when){max-width:33rem}
+.pg-about .faq details p{max-width:34rem}
+
+@media(max-width:900px){.astats{grid-template-columns:repeat(2,minmax(0,1fr))}.astrip{grid-template-columns:repeat(3,minmax(0,1fr))}.astrip a:nth-child(n+4){display:none}.awhere{grid-template-columns:1fr}}
+@media(max-width:640px){.afounders{grid-template-columns:1fr}.afounder{padding:1.1rem}.afounder .mono{width:60px;height:60px;font-size:1.7rem}}
+@media(max-width:520px){.astats b{font-size:2rem}}
+
+/* ---------- reviews: same look as the home page (12 Dec 2026) ---------- */
+.kw{background:#faf6ec}
+.kw .wrap{text-align:center}
+.kw .rate{display:flex;flex-direction:column;align-items:center;gap:.4rem;margin-top:1.2rem;color:var(--gold);letter-spacing:.3em;font-size:1.1rem}
+.kw .rate small{color:var(--muted);letter-spacing:0;font-size:var(--fs-note)}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;margin-top:2rem;text-align:left}
+.rev{display:flex;flex-direction:column;background:#fff;border-radius:6px;padding:1.7rem}
+.rev .who{display:flex;align-items:center;gap:.8rem}
+.rev .av{width:44px;height:44px;border-radius:50%;background:var(--green);color:var(--gold-light);display:grid;place-items:center;font-family:var(--serif);font-size:1.35rem;flex:none}
+.rev .nm{font-family:var(--serif);font-size:1.35rem;color:var(--green);line-height:1.2}
+.rev .stars{color:var(--gold);letter-spacing:.25em;font-size:.875rem;margin:1rem 0 .6rem}
+.rev p{font-size:1rem;line-height:1.7;color:var(--ink);margin-bottom:1.2rem}
+.rev .chip{margin-top:auto;align-self:flex-start;display:inline-block;color:var(--muted);background:var(--cream);padding:.3rem .8rem;border-radius:99px;font-style:italic;font-size:var(--fs-note)}
+.revmore{text-align:center;margin-top:2.2rem}
+.revmore .btn.outline{border:0;background:none;padding:0 0 .3rem;color:var(--green);border-bottom:1px solid var(--gold);border-radius:0}
+.revmore .btn.outline:hover{background:none;color:var(--gold-text)}
+html.js .reviews .reveal:nth-child(2){transition-delay:.12s}html.js .reviews .reveal:nth-child(3){transition-delay:.24s}
+@media(max-width:800px){.reviews{grid-template-columns:1fr}}
+
+/* ---------- what we style ---------- */
+.ws{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,5vw,4rem);align-items:center}
+.ws .mini{margin-top:1rem;color:var(--muted)}
+.ws .chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none}
+.ws .chips li{padding:.55rem 1.1rem;border:1px solid var(--gold);background:#fff;font-size:1rem;color:var(--green)}
+.ws .chips li a{color:inherit;display:block;margin:-.55rem -1.1rem;padding:.55rem 1.1rem;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.ws .chips li a:hover{background:var(--ivory)}
+@media(max-width:800px){.ws{grid-template-columns:1fr}}
+
+@media(prefers-reduced-motion:reduce){
+  .wh .eyebrow,.wh h1,.wh .lead,.wh .ctas,.wh .proof{animation:none}
+  html.js .ch-media.reveal,html.js .ch-media.reveal.in{clip-path:none}
+  html.js .ch-media.reveal img,html.js .ch-media.reveal video{transform:none}
+  .wmas .tile .cap{transition:none}
+}
+@media print{.wh{min-height:0}.wh-media,.wh-pause,.wfilter{display:none!important}.wh,.day,.wgal{background:#fff;color:#000}.wh h1,.day h2,.wgal h2,.ch h3{color:#000}html.js .ch-media.reveal{clip-path:none}}
+
+/* tighter vertical spacing on computers (12 Dec 2026) */
+.pg-wed2 section{padding-block:clamp(2.5rem,5vw,4rem)}
+.pg-wed2 .sechead{margin-bottom:0}
+@media(max-width:800px){.pg-wed2 section{padding-block:2.5rem}}
+
+/* ---------- the day as a compact grid on computers (12 Dec 2026): 3 moments, then 4, text over the photo ---------- */
+@media(min-width:801px){
+  .day .wrap{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1rem}
+  .day-head{grid-column:1/-1;margin-bottom:.8rem}
+  .ch{grid-column:span 3;display:block;position:relative;padding:0}
+  .ch:nth-of-type(-n+3){grid-column:span 4}
+  .ch:nth-of-type(even) .ch-media{order:0}
+  .ch-media{width:100%;height:auto;aspect-ratio:4/5;box-shadow:none}
+  .ch:nth-of-type(-n+3) .ch-media{aspect-ratio:1/1}
+  .ch-text,.ch:nth-of-type(even) .ch-text,.ch:nth-of-type(odd) .ch-text{justify-self:stretch;width:auto;position:absolute;left:0;right:0;bottom:0;max-width:none;padding:4rem 1.2rem 1.1rem;background:linear-gradient(transparent,rgba(2,31,21,.88) 60%);border-radius:0 0 6px 6px;pointer-events:none}
+  .ch-num{font-size:1.6rem;margin-bottom:.2rem;-webkit-text-stroke-color:var(--gold-light)}
+  .ch h3{font-size:1.55rem;color:var(--ivory)}
+  .ch h3::after{margin:.6rem 0 .5rem;width:36px}
+  .ch-text p:last-child{font-size:.95rem;color:rgba(247,241,227,.9)}
+  .ch .reelbtn{place-items:start end}
+}
+
+.revmore .btn.outline{position:relative}
+.revmore .btn.outline::after{content:"";position:absolute;left:-6px;right:-6px;top:50%;height:44px;transform:translateY(-50%)}

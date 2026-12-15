@@ -1,0 +1,80 @@
+/* Contact page (13 Dec 2026). Shares inner.css, festivals.css and nav.css. */
+.ctwrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:start}
+.ctform{background:#fff;border:1px solid var(--sand);border-radius:6px;padding:clamp(1.3rem,3vw,2rem)}
+.ctform h2{font-size:1.7rem;font-weight:500;color:var(--green);margin-bottom:.3rem;line-height:1.2}
+.ctform .ctsub{color:var(--muted);margin-bottom:1.2rem;max-width:32rem;line-height:1.65}
+.ctform label{display:block;margin-bottom:1rem;font-size:var(--fs-note);color:var(--ink);font-weight:500}
+.ctform label small{font-weight:400;color:var(--muted);font-size:var(--fs-note)}
+.ctform input[type=text],.ctform input[type=tel],.ctform input[type=email],.ctform input[type=date],.ctform select,.ctform textarea{display:block;width:100%;margin-top:.35rem;min-height:46px;padding:.65rem .8rem;border:1px solid var(--sand);border-radius:4px;background:#fff;color:var(--ink);font:400 1rem var(--sans)}
+.ctform textarea{min-height:7.5rem;resize:vertical;line-height:1.55}
+.ctform input:focus,.ctform select:focus,.ctform textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+.ctform .ctrow{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}
+.ctform .inl{display:flex;align-items:center;gap:.6rem;font-weight:400}
+.ctform .inl input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--green)}
+.ctform .inl span{display:inline-flex;align-items:center;min-height:44px}
+.ctform .err{display:none;margin-top:.3rem;color:#8a1c1c;font-style:normal;font-weight:400}
+.ctform .err.on{display:block}
+.ctform .bad{border-color:#8a1c1c!important}
+.ctform .ctterms{font-size:var(--fs-note);color:var(--muted);line-height:1.6;margin:.4rem 0 1.1rem}
+.ctform .ctterms a{color:var(--green);text-decoration:underline}
+.ctform .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ctform .ctsend{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.ctform .ctsend .btn[aria-disabled="true"]{opacity:.6;cursor:progress}
+.ctform .ctfail{margin-top:1rem;color:#8a1c1c}
+.ctdone h2{margin-bottom:.6rem}
+.ctdone p{color:var(--ink);line-height:1.7;margin-bottom:.8rem;max-width:32rem}
+.ctdone .ctprev{font-style:italic;color:var(--muted)}
+.ctdone .ctbtns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1rem}
+
+/* choices: question or quotation, and the optional quotation details */
+.ctchoice{border:0;padding:0;margin:0 0 1rem;min-width:0}
+.ctchoice legend{padding:0;margin-bottom:.4rem;font-size:var(--fs-note);color:var(--ink);font-weight:500}
+.ctchoice legend small{font-weight:400;color:var(--muted);font-size:var(--fs-note)}
+.ctchips{display:flex;flex-wrap:wrap;gap:.5rem}
+.ctchips .chip{position:relative;display:block;margin:0}
+.ctchips .chip input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.ctchips .chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--sand);border-radius:99px;background:#fff;color:var(--ink);font:400 var(--fs-note) var(--sans);transition:background .2s,border-color .2s,color .2s}
+.ctchips .chip:hover span{border-color:var(--gold)}
+.ctchips .chip input:checked+span{background:var(--green);border-color:var(--green);color:var(--ivory)}
+.ctchips .chip input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.ctquote{background:var(--cream-soft,#faf6ec);border:1px solid var(--sand);border-radius:6px;padding:1rem 1.1rem .2rem;margin-bottom:1rem}
+.ctquote[hidden]{display:none}
+.ctquote-note{color:var(--muted);font-size:var(--fs-note);line-height:1.6;margin-bottom:.9rem}
+.ctquote select{background:#fff}
+
+/* ways to reach us */
+.ctside{display:grid;gap:1rem;position:sticky;top:6.5rem;align-self:start}
+.ctcard{background:var(--cream-soft,#faf6ec);border:1px solid var(--sand);border-radius:6px;padding:1.2rem 1.3rem}
+.ctcard h3{font-size:1.35rem;font-weight:500;color:var(--green);margin-bottom:.4rem;line-height:1.2}
+.ctcard p{color:var(--ink);line-height:1.6;margin-bottom:.8rem;max-width:26rem}
+.ctcard .btn{margin-right:.5rem;margin-bottom:.4rem}
+.ctcard ul{list-style:none}
+.ctcard li{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;border-bottom:1px solid var(--sand)}
+.ctcard li:last-child{border-bottom:0}
+.ctcard li span{color:var(--muted)}
+.ctcard a:not(.btn){color:var(--green)}
+.ctsoc{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin-top:.2rem}
+.ctsoc a{display:inline-flex;align-items:center;min-height:44px;color:var(--green);text-decoration:underline;text-decoration-color:var(--gold)}
+
+/* what happens next */
+.ctsteps{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2vw,1.5rem);margin-top:1.8rem}
+.ctsteps li{background:#fff;border:1px solid var(--sand);border-radius:6px;padding:1.2rem 1.3rem 1.4rem}
+.ctsteps .n{display:block;font:500 var(--fs-label) var(--sans);letter-spacing:var(--ls-label);color:var(--gold-text);margin-bottom:.6rem}
+.ctsteps h3{font-size:1.55rem;font-weight:500;line-height:1.15;color:var(--green);padding-bottom:.7rem;margin-bottom:.8rem;border-bottom:1px solid var(--gold)}
+.ctsteps p{color:var(--ink);line-height:1.65;max-width:28rem}
+
+/* where we work */
+.awhere{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:start}
+.awhere p:not(.eyebrow){max-width:33rem;color:var(--ink);line-height:1.75}
+.ahours{list-style:none;background:#fff;border:1px solid var(--sand);border-radius:6px;padding:1.3rem 1.5rem}
+.ahours li{padding:.55rem 0;border-bottom:1px solid var(--sand);display:flex;justify-content:space-between;gap:1rem;font-size:1rem}
+.ahours li:last-child{border-bottom:0}
+.ahours span{color:var(--muted)}
+.ahours a{color:var(--green)}
+
+/* line length */
+.pg-contact .sechead .sub,.pg-contact .awhere p:not(.eyebrow){max-width:33rem}
+.pg-contact .faq details p{max-width:34rem}
+
+@media(max-width:900px){.ctside{position:static}.awhere{grid-template-columns:1fr}.ctwrap{grid-template-columns:1fr}.ctsteps{grid-template-columns:1fr}}
+@media(max-width:520px){.ctform .ctrow{grid-template-columns:1fr}.ctcard li{flex-direction:column;gap:.1rem}}
