@@ -103,3 +103,5 @@ html.js .reviews .reveal:nth-child(2){transition-delay:.12s}html.js .reviews .re
 
 .revmore .btn.outline{position:relative}
 .revmore .btn.outline::after{content:"";position:absolute;left:-6px;right:-6px;top:50%;height:44px;transform:translateY(-50%)}
+
+.aflist{list-style:none;margin:.7rem 0 .2rem;padding:0;display:flex;flex-wrap:wrap;gap:.4rem .5rem}.aflist li{font-size:var(--fs-note);color:var(--green);background:var(--cream,#f7f2e8);border:1px solid var(--sand);border-radius:999px;padding:.2rem .7rem;line-height:1.5}.afounder p.aquote{margin-top:.8rem;font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--green);line-height:1.5}.afounder p:not(.role):not(.aquote):not(.todo){margin-bottom:.7rem}
