@@ -683,3 +683,12 @@ footer li a::before{content:"";position:absolute;inset:-.35rem -.3rem}
 .ph-short .ph-row{grid-template-columns:minmax(0,1fr);gap:1rem 0;align-items:start}
 .ph-short .ph-side{align-items:center;flex-direction:row;flex-wrap:wrap;gap:.8rem 1.6rem;padding-bottom:0}
 .ph-short .proof{white-space:normal}
+
+/* touch screens: list links and small links get a full 44px tap row. The look stays the same: the extra area is invisible. */
+@media(pointer:coarse){
+  .ahours li a,.ctcard li a{position:relative}
+  .ahours li a::before,.ctcard li a::before{content:"";position:absolute;inset:-.65rem -.3rem}
+  .areacard h3 a{position:relative}
+  .areacard h3 a::after{content:"";position:absolute;inset:-.55rem 0}
+  .seealso p{padding:.3rem 0}
+}
