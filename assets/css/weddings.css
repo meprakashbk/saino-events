@@ -93,7 +93,7 @@ html.js .ch-text.reveal{transition-delay:.25s}
 .wfilter button:hover{background:var(--cream)}
 .wfilter button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:var(--ivory)}
 .wfilter button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.wmas{columns:5 200px;column-gap:1rem;margin-top:1.4rem}
+.wmas{columns:4 200px;column-gap:1rem;margin-top:1.4rem}
 .wmas .tile{position:relative;display:block;margin:0 0 1rem;break-inside:avoid;overflow:hidden;border-radius:6px;background:var(--sand)}
 .wmas .tile[hidden]{display:none}
 .wmas .tile img{width:100%;height:auto;display:block;transition:transform .9s cubic-bezier(.2,.7,.2,1)}

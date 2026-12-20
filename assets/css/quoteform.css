@@ -1,0 +1,86 @@
+/* Quotation form on the Contact page (20 Dec 2026). The same form as the home page (assets/js/quoteform.js), dressed to sit inside the Contact card.
+   Field and label styles come from contact.css (.ctform); this file only adds what the steps, chips and thank-you need. */
+#enq{--field-line:var(--sand);--error:#8a1c1c;display:grid;gap:1.1rem;margin-top:.2rem;scroll-margin-top:96px}
+#enq[hidden],#enq [hidden]{display:none!important}
+#enq label{margin-bottom:0}
+#enq .fq{display:none}
+#enq fieldset{border:0;padding:0;margin:0;min-width:0;display:grid;gap:1.1rem}
+#enq legend{font-family:var(--serif);font-size:1.45rem;font-weight:500;color:var(--green);line-height:1.2;margin-bottom:.5rem;padding:0}
+#enq legend:focus{outline:none}
+#enq .row{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+#enq .fintro{display:block;grid-template-columns:none;gap:0;margin:0;color:var(--muted);font-size:var(--fs-note);line-height:1.6}
+#enq .err{margin-top:.3rem}
+#enq input[aria-invalid="true"],#enq select[aria-invalid="true"],#enq textarea[aria-invalid="true"]{border-color:var(--error)}
+
+/* progress bar and step note (shown once "Add more details" is opened) */
+#enq .fbar{display:flex;gap:6px}
+#enq .fbar span{flex:1;height:3px;background:var(--sand);transition:background .4s}
+#enq .fbar span.on{background:var(--gold)}
+#enq .fnote{margin:0;text-transform:uppercase;letter-spacing:var(--ls-label);font-size:var(--fs-label);font-weight:500;color:var(--gold-text)}
+
+/* choices as pills */
+#enq .grp .gl{display:block;margin-bottom:.4rem;font-size:var(--fs-note);font-weight:500;color:var(--ink)}
+#enq .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+#enq .chip{position:relative;display:block;margin:0}
+#enq .chip input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+#enq .chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--sand);border-radius:99px;background:#fff;color:var(--ink);font:400 var(--fs-note) var(--sans);transition:background .2s,border-color .2s,color .2s}
+#enq .chip:hover span{border-color:var(--gold)}
+#enq .chip input:checked+span{background:var(--green);border-color:var(--green);color:var(--ivory)}
+#enq .chip input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+#enq .chips[aria-invalid="true"] .chip span{border-color:var(--error)}
+
+/* collection and extras (opened with "Add") */
+#enq .fpick{display:grid;gap:1.1rem;padding-block:1.1rem;border-block:1px solid var(--sand)}
+#enq .fpick.collapsed{padding-block:.5rem}
+#enq .fpick.collapsed>:not(.fchoice){display:none}
+#enq:not(.quick) .fchoice{display:none}
+#enq .fchoice{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 1rem}
+#enq .fchoice span{font-weight:500;color:var(--green)}
+#enq .pinfo{margin-top:-.4rem;font-size:var(--fs-note);color:var(--muted)}
+#enq .pinfo ul{list-style:none;padding:0;margin-top:.5rem;display:grid;grid-template-columns:1fr 1fr;gap:.35rem 1.1rem;color:var(--ink)}
+#enq .qpkg{margin:0;font-weight:500;color:var(--green)}
+#enq .linkbtn{background:none;border:0;border-bottom:1px solid var(--gold);padding:0 0 .25rem;min-height:44px;color:var(--green);font:500 var(--fs-action)/1.2 var(--sans);letter-spacing:var(--ls-action);text-transform:uppercase;cursor:pointer}
+#enq .linkbtn:hover{color:var(--gold-text)}
+#enq .fchoice .linkbtn{border-bottom:0;min-width:44px;padding:0;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:.45em}
+
+/* consent, buttons, errors */
+#enq .fconsent{display:grid;gap:.5rem}
+#enq .fterms{margin:0;font-size:var(--fs-note);color:var(--muted);line-height:1.6}
+#enq .fterms a{color:var(--green);text-decoration:underline}
+#enq .fnav{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:flex-end}
+#enq .ferr{margin:0;color:var(--error)}
+#enq .ferr a{text-decoration:underline}
+#enq .btn[aria-disabled="true"]{opacity:.6;cursor:progress}
+
+/* the short first view: name, phone, email, event, date, venue and how you heard in two columns */
+#enq.quick{grid-template-columns:1fr 1fr;column-gap:1.1rem}
+#enq.quick>*{grid-column:1/-1}
+#enq.quick fieldset,#enq.quick .row{display:contents}
+#enq.quick legend,#enq.quick .fbar,#enq.quick .fnote{display:none}
+#enq.quick .q1{order:1}
+#enq.quick .q2{order:2}
+#enq.quick .q3{order:3}
+#enq.quick .q4{order:4}
+#enq.quick .q5{order:5}
+#enq.quick .q6{order:6}
+#enq.quick .q7{order:7;grid-column:1/-1}
+#enq.quick .q8{order:8;grid-column:1/-1}
+#enq.quick .ferr{order:8}
+#enq.quick .fpick{order:9}
+#enq.quick #fmore{order:10;justify-self:start}
+#enq.quick .fconsent{order:11}
+#enq.quick .fnav{order:12;justify-content:flex-start}
+#enq.quick .fdone{order:13}
+
+/* thank-you: the intro and the choice step aside once the request is sent */
+#ctbox:has(#fdone:not([hidden])) .ctsub,#ctbox:has(#fdone:not([hidden])) .ctchoice{display:none}
+
+#enq .fdone h3{font-size:1.7rem;font-weight:500;color:var(--green);line-height:1.2;overflow-wrap:anywhere}
+#enq .fdone p{margin:.6rem 0;color:var(--ink);line-height:1.7;max-width:32rem}
+#enq .fdone .fnav{justify-content:flex-start;margin-top:1.2rem}
+#enq .fdone .fnav+.fnav{margin-top:1rem;gap:1.8rem}
+#enq .fdone .demo{margin-top:1.2rem;font-style:italic;color:var(--muted);font-size:var(--fs-note)}
+
+@media(max-width:600px){#enq.quick{grid-template-columns:1fr}#enq .row{grid-template-columns:1fr}#enq .pinfo ul{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){#enq .fbar span,#enq .chip span{transition:none}}
+@media(forced-colors:active){#enq .chip input:checked+span{forced-color-adjust:none;background:Highlight;color:HighlightText;border-color:Highlight}}

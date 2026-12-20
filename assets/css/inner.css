@@ -44,8 +44,8 @@ header nav a:hover::after,header nav a[aria-current="page"]::after{transform:sca
 .burger{display:none;background:none;border:0;cursor:pointer;position:relative;width:44px;height:44px}
 .burger span{position:absolute;left:10px;right:10px;height:1.5px;background:var(--ivory);transition:.3s}
 .burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
-@media(min-width:901px) and (max-width:1180px){header nav ul{gap:1.4rem}header nav a{font-size:var(--fs-label);letter-spacing:.1em}.logo img{height:52px}}
-@media(max-width:900px){
+@media(min-width:56.3125em) and (max-width:73.75em){header nav ul{gap:1.4rem}header nav a{font-size:var(--fs-label);letter-spacing:.1em}.logo img{height:52px}}
+@media(max-width:56.25em){
   .burger{display:block}
   header nav{position:absolute;top:78px;left:0;right:0;background:var(--green);border-bottom:1px solid var(--gold);max-height:0;overflow:hidden}
   header nav.open{max-height:420px}
@@ -62,7 +62,7 @@ header nav a:hover::after,header nav a[aria-current="page"]::after{transform:sca
 .crumbs li+li::before{content:"/";margin-right:.6rem;color:var(--gold-text)}
 .crumbs a{text-decoration:underline;text-underline-offset:.2em}
 .crumbs a:hover{color:var(--gold-text)}
-@media(max-width:900px){.crumbs a{display:inline-block;padding:.7rem 0}}
+@media(max-width:56.25em){.crumbs a{display:inline-block;padding:.7rem 0}}
 
 /* sections */
 section{padding-block:clamp(4rem,8vw,7rem)}
@@ -84,7 +84,7 @@ section h2{font-weight:400;letter-spacing:.005em;font-size:clamp(2rem,3.6vw,3rem
 .pagehero .proof span{color:var(--gold-text);letter-spacing:.15em;margin-right:.4rem}
 .heroimg{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--sand);border:1px solid var(--gold);border-radius:8px}
 .heroimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-@media(max-width:900px){
+@media(max-width:56.25em){
   .pagehero .grid{grid-template-columns:1fr}
   .heroimg{aspect-ratio:4/3;order:-1;margin-bottom:.4rem}
   .heroimg img{object-position:50% 60%}
@@ -96,8 +96,8 @@ section h2{font-weight:400;letter-spacing:.005em;font-size:clamp(2rem,3.6vw,3rem
 section.tint .offers li{background:#fff}
 .offers h3{font-size:1.6rem;margin-bottom:.6rem}
 .offers p{color:var(--muted)}
-@media(max-width:900px){.offers{grid-template-columns:1fr}}
-@media(min-width:601px) and (max-width:900px){.offers{grid-template-columns:1fr 1fr}}
+@media(max-width:56.25em){.offers{grid-template-columns:1fr}}
+@media(min-width:601px) and (max-width:56.25em){.offers{grid-template-columns:1fr 1fr}}
 
 /* styles of wedding */
 .styles{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;margin-top:3rem;list-style:none}
@@ -106,7 +106,7 @@ section.tint .offers li{background:#fff}
 .styles li:hover .sphoto img{transform:scale(1.04)}
 .styles h3{font-size:1.5rem;margin-bottom:.2rem}
 .styles p{color:var(--muted)}
-@media(max-width:900px){.styles{grid-template-columns:1fr 1fr;gap:1.4rem 1rem}.styles h3{font-size:1.3rem}}
+@media(max-width:56.25em){.styles{grid-template-columns:1fr 1fr;gap:1.4rem 1rem}.styles h3{font-size:1.3rem}}
 
 /* gallery */
 .gal2{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:clamp(260px,32vw,440px);gap:1rem;margin-top:3rem}
@@ -119,7 +119,7 @@ section.tint .offers li{background:#fff}
 .steps li::before{content:counter(s,decimal-leading-zero);display:block;font-family:var(--serif);font-size:2.2rem;color:var(--gold-text);line-height:1;margin-bottom:.6rem}
 .steps h3{font-size:1.5rem;margin-bottom:.4rem}
 .steps p{color:var(--muted)}
-@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:56.25em){.steps{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.steps{grid-template-columns:1fr}}
 
 /* faq */
@@ -164,7 +164,7 @@ footer :focus-visible{outline-color:var(--gold-light)}
 .fab .wa{background:var(--green);color:var(--gold-light);border:1.5px solid var(--gold)}
 .fab a span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .fab svg{width:24px;height:24px}
-@media(max-width:900px){.fab .call{display:none}}
+@media(max-width:56.25em){.fab .call{display:none}}
 @media(max-width:700px){.fab{right:.75rem;bottom:.75rem}}
 
 @media(prefers-reduced-motion:reduce){
@@ -173,7 +173,7 @@ footer :focus-visible{outline-color:var(--gold-light)}
 }
 
 /* 44px touch targets without changing how the text links look */
-@media(max-width:900px),(pointer:coarse){
+@media(max-width:56.25em),(pointer:coarse){
   .txtlink{position:relative}
   .txtlink::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:44px;transform:translateY(-50%)}
   .more{margin-top:1.6rem}
@@ -262,8 +262,8 @@ section[id]{scroll-margin-top:140px}
 .svlist p{color:var(--muted)}
 .svlist h3,.svlist p{overflow-wrap:break-word;hyphens:auto}
 html.js .svlist .reveal:nth-child(4n+2){transition-delay:.12s}html.js .svlist .reveal:nth-child(4n+3){transition-delay:.24s}html.js .svlist .reveal:nth-child(4n+4){transition-delay:.36s}
-@media(max-width:900px){.svlist,.svlist.c3{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1rem}.svlist h3{font-size:1.25rem}.svlist p{font-size:.95rem}html.js .svlist .reveal{transition-delay:0s!important}}
-@media(max-width:900px){.jump{top:78px}}
+@media(max-width:56.25em){.svlist,.svlist.c3{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1rem}.svlist h3{font-size:1.25rem}.svlist p{font-size:.95rem}html.js .svlist .reveal{transition-delay:0s!important}}
+@media(max-width:56.25em){.jump{top:78px}}
 @media(prefers-reduced-motion:reduce){.svlist li:hover .sphoto img{transform:none}.svlist h3 span{transition:none}}
 
 /* ===== service detail (layered: photo, title, line, ticks, good for, more, ask) ===== */
@@ -312,7 +312,7 @@ html.js .svlist .reveal:nth-child(4n+2){transition-delay:.12s}html.js .svlist .r
 .sv-card>p{padding:1rem 1.2rem .6rem;color:var(--muted);font-size:.98rem;line-height:1.55;border-top:1px solid var(--line)}
 .svlist.c2 .sphoto h3{font-size:2rem;padding:0 1.6rem 1.4rem}
 .svlist.c2 .sv-card>p{padding:1.2rem 1.6rem .6rem}
-@media(max-width:900px){.svlist .sphoto h3{font-size:1.2rem;padding:0 .8rem .8rem}.svlist .sphoto h3::before{width:20px;margin-bottom:.45rem}.sv-card>p{padding:.8rem .8rem .4rem;font-size:.9rem}.svlist.c2 .sphoto h3{font-size:1.35rem;padding:0 .9rem .9rem}.svlist.c2 .sv-card>p{padding:.9rem .9rem .4rem}}
+@media(max-width:56.25em){.svlist .sphoto h3{font-size:1.2rem;padding:0 .8rem .8rem}.svlist .sphoto h3::before{width:20px;margin-bottom:.45rem}.sv-card>p{padding:.8rem .8rem .4rem;font-size:.9rem}.svlist.c2 .sphoto h3{font-size:1.35rem;padding:0 .9rem .9rem}.svlist.c2 .sv-card>p{padding:.9rem .9rem .4rem}}
 @media(prefers-reduced-motion:reduce){.svlist .sphoto h3::before{transition:none}}
 
 /* ===== services: cards open a slide-in panel (phone: sheet from the bottom; larger: side panel from the right) ===== */
@@ -357,7 +357,7 @@ dialog.sheet.in .sheet-box{transform:none}
   .sheet .svdetail{padding:1.2rem 1.1rem 2rem}
   .sheet .sd-photo{aspect-ratio:4/3}
 }
-@media(max-width:900px){.sv-cue{margin:auto .8rem .9rem;font-size:.7rem}}
+@media(max-width:56.25em){.sv-cue{margin:auto .8rem .9rem;font-size:.7rem}}
 @media(prefers-reduced-motion:reduce){dialog.sheet,.sheet-box,.sv-cue::after,.svlist>li.sv-item{transition:none}}
 /* weddings: one wide card in the same style, three photos side by side */
 .svlist.c1{grid-template-columns:1fr}
@@ -394,7 +394,7 @@ html.js .hs-steps .reveal:nth-child(2){transition-delay:.1s}html.js .hs-steps .r
 @media(max-width:1000px){.howstrip .wrap{grid-template-columns:1fr;gap:1.6rem}.hs-head h2{white-space:normal}.hs-more{justify-self:start}}
 @media(max-width:600px){.hs-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem 0}.hs-steps li{font-size:1.15rem}}
 .svlist.c2 .sv-cue{margin-left:1.6rem;margin-right:1.6rem}
-@media(max-width:900px){.svlist.c2 .sv-cue{margin-left:.9rem;margin-right:.9rem}}
+@media(max-width:56.25em){.svlist.c2 .sv-cue{margin-left:.9rem;margin-right:.9rem}}
 /* ===== critique fixes (10 Dec 2026) ===== */
 /* 1. pinned ask bar at the bottom of the slide-in panel */
 .sheet .sd-ask{display:none}
@@ -442,7 +442,7 @@ html.js .hs-steps .reveal:nth-child(2){transition-delay:.1s}html.js .hs-steps .r
 /* footer group titles are h2 (no skipped heading level), styled as before */
 footer h2.fh{font:500 var(--fs-label) var(--sans);letter-spacing:var(--ls-label);text-transform:uppercase;color:var(--gold-light);margin-bottom:1rem}
 /* "View details" readable on phones */
-@media(max-width:900px){.sv-cue{font-size:.8rem;letter-spacing:.12em}}
+@media(max-width:56.25em){.sv-cue{font-size:.8rem;letter-spacing:.12em}}
 /* proof line: each part stays together; on phones the dot goes and the parts stack */
 .proof .pf{white-space:nowrap}
 @media(max-width:600px){.proof .pf-dot{display:none}.proof .pf{display:block}.proof .pf+.pf{margin-top:.25rem}}
@@ -469,7 +469,7 @@ h1,h2,h3,h4,.lead,.btn,.txtlink{overflow-wrap:break-word;hyphens:auto}
 .svlist.c3{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(11rem,calc(33.33% - 1.07rem))),1fr))}
 .svlist.c2{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(11rem,calc(50% - .8rem))),1fr))}
 .svlist.c1{grid-template-columns:minmax(0,1fr)}
-@media(max-width:900px){
+@media(max-width:56.25em){
   .pagehero .grid{grid-template-columns:minmax(0,1fr)}
   .svlist,.svlist.c3,.svlist.c2{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(8rem,calc(50% - .5rem))),1fr))}
 }
@@ -487,13 +487,13 @@ footer ul a{display:inline-block;min-width:44px}
   .jump .wrap::after{width:72px;background:linear-gradient(to right,rgba(255,255,255,0),#fff 55%);content:"\203A";display:flex;align-items:center;justify-content:flex-end;padding-right:calc(4vw + .3rem);font:400 1.7rem/1 var(--sans);color:var(--gold-text);box-sizing:content-box}
 }
 /* floating buttons wait until past the opening on phones (the opening has its own buttons) */
-@media(max-width:900px){
+@media(max-width:56.25em){
   .fab.fab-wait{transition:opacity .35s,transform .35s,visibility .35s}
   .fab.fab-wait:not(.on){opacity:0;visibility:hidden;transform:translateY(14px)}
 }
 @media(prefers-reduced-motion:reduce){.fab.fab-wait{transition:none}}
 /* ===== smaller cards and headings on the Services page, computers only (10 Dec 2026) ===== */
-@media(min-width:901px){
+@media(min-width:56.3125em){
   .pg-compact .pagehero h1{font-size:clamp(2.3rem,4.4vw,3.5rem)}
   .pg-compact section h2{font-size:clamp(2rem,3.1vw,2.5rem)}
   .pg-services .svlist .sphoto,.pg-services .svlist.c2 .sphoto{aspect-ratio:4/3}
@@ -510,23 +510,23 @@ footer ul a{display:inline-block;min-width:44px}
 .pagehero .proof .pf>span{letter-spacing:.15em;color:var(--gold-text);margin-right:.4rem}
 .pagehero h1{text-wrap:balance}
 /* Services page opening photo a little shorter on computers */
-@media(min-width:901px){.pg-compact .heroimg{aspect-ratio:5/6;max-height:486px;justify-self:end;width:100%;max-width:405px}}
+@media(min-width:56.3125em){.pg-compact .heroimg{aspect-ratio:5/6;max-height:486px;justify-self:end;width:100%;max-width:405px}}
 /* Weddings page: same smaller sizes on computers */
-@media(min-width:901px){
+@media(min-width:56.3125em){
   .pg-compact .gal2{grid-auto-rows:clamp(198px,20.7vw,270px)}
   .pg-compact .styles .sphoto{aspect-ratio:1/1}
   .pg-compact .styles h3{font-size:1.3rem}
 }
 /* Services and Weddings on computers: everything 10% smaller, like viewing at 90% in the browser (10 Dec 2026).
    Text and spacing are in rem, so a 90% root size shrinks them; the content width shrinks by the same 10%. */
-@media(min-width:901px){
+@media(min-width:56.3125em){
   html:has(body.pg-compact){font-size:90%}
   .pg-compact .wrap{width:min(1062px,92%)}
 }
-@media(min-width:901px){.pg-compact .sheet-box{width:min(504px,94vw)}}
-@media(min-width:901px){.pg-services .sv-wide .sphoto.sv-trio{aspect-ratio:auto;width:100%}}
+@media(min-width:56.3125em){.pg-compact .sheet-box{width:min(504px,94vw)}}
+@media(min-width:56.3125em){.pg-services .sv-wide .sphoto.sv-trio{aspect-ratio:auto;width:100%}}
 /* ===== Services page text sizes on computers: layout stays at 90%, text back near full size (10 Dec 2026) ===== */
-@media(min-width:901px){
+@media(min-width:56.3125em){
   body.pg-services,body.pg-weddings,body.pg-gallery,body.pg-festivals{--fs-label:13px;--fs-action:13px;--fs-note:14px;font-size:16px}
   .pg-services header nav a,.pg-weddings header nav a,.pg-gallery header nav a,.pg-festivals header nav a{font-size:12.5px}
   .pg-services .lead,.pg-weddings .lead,.pg-gallery .lead,.pg-festivals .lead{font-size:17px}
@@ -563,7 +563,7 @@ html.js .svlist>li.sv-item.reveal{transition-property:opacity,transform,box-shad
    Card photos keep the computer shape (4:3) everywhere. Tablets show three cards a row with the short line, like computers.
    Phones keep two a row, photo and title only, at a readable size. */
 .pg-services .svlist>li.sv-item:not(.sv-wide) .sphoto,.pg-services .svlist.c2>li.sv-item .sphoto{aspect-ratio:4/3}
-@media(min-width:601px) and (max-width:900px){
+@media(min-width:601px) and (max-width:56.25em){
   .pg-services .svlist:not(.c1),.pg-services .svlist.c3,.pg-services .svlist.c2{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem 1.2rem}
   .pg-services .svlist>li.sv-item:not(.sv-wide) .sv-card>p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;padding:.8rem .9rem 0;margin-bottom:.5rem;font-size:.9rem}
   .pg-services .svlist .sphoto h3,.pg-services .svlist.c2 .sphoto h3{font-size:1.25rem;padding:0 .9rem .8rem}
@@ -614,11 +614,11 @@ dialog.sheet{overflow:clip}
 /* short panels on tall screens: the WhatsApp bar stays at the bottom edge instead of floating mid-panel */
 .sheet-box{display:flex;flex-direction:column}.sheet-body{flex:1 0 auto}
 /* Services and effects (10 cards, regrouped 10 Dec 2026): a short last row sits in the centre instead of hanging left */
-@media(min-width:901px){
+@media(min-width:56.3125em){
   .pg-services .svlist.sv-services{display:flex;flex-wrap:wrap;justify-content:center;gap:2.6rem 1.6rem}
   .pg-services .svlist.sv-services>li.sv-item{flex:0 0 calc((100% - 4.8rem)/4);min-width:0}
 }
-@media(min-width:601px) and (max-width:900px){
+@media(min-width:601px) and (max-width:56.25em){
   .pg-services .svlist.sv-services{display:flex;flex-wrap:wrap;justify-content:center;gap:1.6rem 1.2rem}
   .pg-services .svlist.sv-services>li.sv-item{flex:0 0 calc((100% - 2.4rem)/3);min-width:0}
 }
@@ -632,7 +632,7 @@ dialog.sheet{overflow:clip}
 .ph-short .ph-side{display:flex;flex-direction:column;align-items:flex-end;gap:.9rem;padding-bottom:.3rem}
 .ph-short .ctas{margin-top:0}
 .ph-short .proof{margin-top:0;white-space:nowrap}
-@media(max-width:900px){
+@media(max-width:56.25em){
   .ph-short .ph-row{grid-template-columns:minmax(0,1fr)}
   .ph-short .ph-side{align-items:flex-start;flex-direction:row;flex-wrap:wrap;align-items:center;gap:.8rem 1.4rem}
   .ph-short .proof{white-space:normal}
@@ -650,32 +650,32 @@ footer li a{position:relative}
 footer li a::before{content:"";position:absolute;inset:-.35rem -.3rem}
 
 /* eight menu links on the inner pages: keep clear space around the logo and the quote button (12 Dec 2026) */
-@media(min-width:901px){
+@media(min-width:56.3125em){
   .pg-compact header nav{margin-inline:1rem}
   .pg-compact header nav ul{gap:1.5rem}
 }
-@media(min-width:901px) and (max-width:1180px){
+@media(min-width:56.3125em) and (max-width:73.75em){
   .pg-compact header nav{margin-inline:.6rem}
   .pg-compact header nav ul{gap:1rem}
   .pg-compact header nav a{letter-spacing:.06em}
 }
 
 /* nine menu links: a little smaller on narrow computers so nothing touches (12 Dec 2026) */
-@media(min-width:901px) and (max-width:1100px){
+@media(min-width:56.3125em) and (max-width:68.75em){
   .pg-compact header nav ul{gap:.85rem}
   .pg-compact header nav a{font-size:11.5px;letter-spacing:.04em}
   .pg-compact header nav{margin-inline:.9rem}
 }
 
 /* nine menu links on computers: the quotation button keeps its full width (12 Dec 2026) */
-@media(min-width:901px){
+@media(min-width:56.3125em){
   .pg-compact header .nav>.btn,.pg-compact header .nav>a.btn{flex-shrink:0;white-space:nowrap}
 }
-@media(min-width:1101px){
+@media(min-width:68.8125em){
   .pg-compact header nav{margin-inline:.8rem}
   .pg-compact header nav ul{gap:1.05rem}
 }
-@media(min-width:1101px) and (max-width:1330px){
+@media(min-width:68.8125em) and (max-width:1330px){
   .pg-compact header nav a{letter-spacing:.05em}
 }
 

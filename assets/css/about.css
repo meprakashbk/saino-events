@@ -39,7 +39,7 @@
 .pg-about .sechead .sub,.pg-about .fintro p:not(.eyebrow),.pg-about .fplan p,.pg-about .fcard p:not(.fc-when){max-width:33rem}
 .pg-about .faq details p{max-width:34rem}
 
-@media(max-width:900px){.astats{grid-template-columns:repeat(2,minmax(0,1fr))}.astrip{grid-template-columns:repeat(3,minmax(0,1fr))}.astrip a:nth-child(n+4){display:none}.awhere{grid-template-columns:1fr}}
+@media(max-width:56.25em){.astats{grid-template-columns:repeat(2,minmax(0,1fr))}.astrip{grid-template-columns:repeat(3,minmax(0,1fr))}.astrip a:nth-child(n+4){display:none}.awhere{grid-template-columns:1fr}}
 @media(max-width:640px){.afounders{grid-template-columns:1fr}.afounder{padding:1.1rem}.afounder .mono{width:60px;height:60px;font-size:1.7rem}}
 @media(max-width:520px){.astats b{font-size:2rem}}
 

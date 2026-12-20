@@ -26,7 +26,7 @@
 .ctdone .ctprev{font-style:italic;color:var(--muted)}
 .ctdone .ctbtns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1rem}
 
-/* choices: question or quotation, and the optional quotation details */
+/* choice: question or quotation */
 .ctchoice{border:0;padding:0;margin:0 0 1rem;min-width:0}
 .ctchoice legend{padding:0;margin-bottom:.4rem;font-size:var(--fs-note);color:var(--ink);font-weight:500}
 .ctchoice legend small{font-weight:400;color:var(--muted);font-size:var(--fs-note)}
@@ -37,10 +37,6 @@
 .ctchips .chip:hover span{border-color:var(--gold)}
 .ctchips .chip input:checked+span{background:var(--green);border-color:var(--green);color:var(--ivory)}
 .ctchips .chip input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
-.ctquote{background:var(--cream-soft,#faf6ec);border:1px solid var(--sand);border-radius:6px;padding:1rem 1.1rem .2rem;margin-bottom:1rem}
-.ctquote[hidden]{display:none}
-.ctquote-note{color:var(--muted);font-size:var(--fs-note);line-height:1.6;margin-bottom:.9rem}
-.ctquote select{background:#fff}
 
 /* ways to reach us */
 .ctside{display:grid;gap:1rem;position:sticky;top:6.5rem;align-self:start}
@@ -76,5 +72,6 @@
 .pg-contact .sechead .sub,.pg-contact .awhere p:not(.eyebrow){max-width:33rem}
 .pg-contact .faq details p{max-width:34rem}
 
-@media(max-width:900px){.ctside{position:static}.awhere{grid-template-columns:1fr}.ctwrap{grid-template-columns:1fr}.ctsteps{grid-template-columns:1fr}}
+@media(max-width:56.25em){.ctside{position:static}.awhere{grid-template-columns:1fr}.ctwrap{grid-template-columns:1fr}.ctsteps{grid-template-columns:1fr}}
 @media(max-width:520px){.ctform .ctrow{grid-template-columns:1fr}.ctcard li{flex-direction:column;gap:.1rem}}
+

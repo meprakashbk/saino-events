@@ -13,7 +13,7 @@ html.js .gset:not(.open) .tile.more{display:none}
 .gset .tile:hover .cap,.gset .tile:focus-visible .cap{opacity:1;transform:none}
 .gset .tile:focus-visible{outline:3px solid var(--gold);outline-offset:-4px}
 @media(hover:none){.gset .tile .cap{opacity:1;transform:none;font-size:1rem;padding:1.6rem .7rem .55rem}}
-@media(max-width:1100px){.gset .tile{flex-basis:calc((100% - 3rem)/4)}}
+@media(max-width:68.75em){.gset .tile{flex-basis:calc((100% - 3rem)/4)}}
 @media(max-width:780px){.gset .tile{flex-basis:calc((100% - 2rem)/3)}}
 @media(max-width:560px){.gset{gap:.6rem}.gset .tile{flex-basis:calc((100% - .6rem)/2)}}
 .gmore{text-align:center;margin-top:1.8rem}
